@@ -1,0 +1,21 @@
+{
+ "s01": {
+  "t01": "Home",
+  "t02": "Professional Programs",
+  "t03": "Professional Programs",
+  "t04": "Why Professional Qualifications ?",
+  "t05": "qualifications",
+  "t06": "Professional accounting and finance qualifications are more than academic achievements - they are globally recognized credentials that validate your expertise, enhance your professional credibility, and equip you with the practical skills needed to excel in today's dynamic business environment"
+ },
+ "s02": {
+  "t01": "Choose your",
+  "t02": "path.",
+  "t03": "Whichever program suits you, the application process is the same. Begin online, admissions counsellors will guide you through.",
+  "t04": "Apply Now"
+ },
+ "removed_keys": [
+  "s01.t05",
+  "s02.t03"
+ ],
+ "extra_blocks": []
+}

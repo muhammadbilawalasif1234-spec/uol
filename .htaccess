@@ -1,0 +1,65 @@
+# LSAF, University of Lahore - server rules
+# Apache only. If the server runs Nginx, see DEPLOYMENT-NOTES.md for the equivalent.
+
+# ----------------------------------------------------------------------
+# CACHING
+# Pages and CMS data must never be cached, otherwise a visitor (or Google)
+# can be served a stale page long after you publish. This is what caused an
+# old copy of professional.html - with an outdated menu - to still be served.
+# Static assets are safe to cache hard because every reference carries a ?v=
+# version string that changes whenever the file changes.
+# ----------------------------------------------------------------------
+<IfModule mod_headers.c>
+  # HTML: always revalidate with the server
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "no-cache, must-revalidate, max-age=0"
+  </FilesMatch>
+
+  # CMS content: always fresh, so published edits appear immediately
+  <FilesMatch "\.(json)$">
+    Header set Cache-Control "no-cache, must-revalidate, max-age=0"
+  </FilesMatch>
+
+  # Fingerprinted assets: cache hard
+  <FilesMatch "\.(css|js|woff2?|ttf|eot)$">
+    Header set Cache-Control "public, max-age=31536000"
+  </FilesMatch>
+
+  # Images, PDFs and flyers: a week, revalidated
+  <FilesMatch "\.(png|jpe?g|gif|webp|svg|ico|pdf)$">
+    Header set Cache-Control "public, max-age=604800, must-revalidate"
+  </FilesMatch>
+
+  # ------------------------------------------------------------------
+  # SECURITY HEADERS
+  # ------------------------------------------------------------------
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "geolocation=(), microphone=(self), camera=()"
+</IfModule>
+
+# ----------------------------------------------------------------------
+# COMPRESSION
+# ----------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml \
+    application/javascript application/json image/svg+xml
+</IfModule>
+
+# ----------------------------------------------------------------------
+# ERROR PAGES
+# ----------------------------------------------------------------------
+ErrorDocument 404 /404.html
+
+# ----------------------------------------------------------------------
+# PROTECT SOURCE AND BACKUP FILES
+# ----------------------------------------------------------------------
+<FilesMatch "(^\.|\.(bak|log|md)$)">
+  Require all denied
+</FilesMatch>
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # never serve the git directory
+  RewriteRule ^\.git - [F,L]
+</IfModule>

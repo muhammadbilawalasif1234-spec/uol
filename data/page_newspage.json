@@ -1,0 +1,36 @@
+{
+ "s01": {
+  "t01": "Home",
+  "t02": "News & Events",
+  "t03": "News & Events",
+  "t04": "What’s happening at",
+  "t05": "LSAF.",
+  "t06": "Notices, timetables, datesheets, application Forms and information about upcoming events are available here."
+ },
+ "s02": {
+  "t01": "01 / Notice board",
+  "t02": "Notices & downloads.",
+  "t03": "Timetables, datesheets, registration forms and important announcements."
+ },
+ "s03": {
+  "t01": "02 / Upcoming events",
+  "t02": "Upcoming events.",
+  "t03": "Guest lectures, industry talks, career drives and scholarship announcements."
+ },
+ "s04": {
+  "t01": "03 / Recent events",
+  "t02": "LSAF Event Gallery",
+  "t03": "Highlights from the last few events at LSAF."
+ },
+ "s05": {
+  "t01": "Now accepting admissions for Spring 2027",
+  "t02": "Stay",
+  "t03": "connected.",
+  "t04": "Events are announced in student groups and on our social media platforms.",
+  "t05": "Get in touch"
+ },
+ "removed_keys": [
+  "s03.t03"
+ ],
+ "extra_blocks": []
+}

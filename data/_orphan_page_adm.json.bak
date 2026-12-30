@@ -1,0 +1,33 @@
+{
+ "dates": {
+  "r5_stage": "Offer Letters Issued Up till",
+  "r6_note": "An Orientation week before classes",
+  "r5_date": "Scheduled Communicated by UniversitySeptember 15, 2026",
+  "r4_date": "Within a week of Entry Test",
+  "r3_date": "22 August 2026",
+  "r2_date": "28 June 2026",
+  "r4_stage": "Interviews where Applicable"
+ },
+ "process": {
+  "s3_text": "Interview is mandatory for MS/MPhil and PhD students. The interview will assess a candidate through evaluation and assessment of his subject knowledge, analytical ability, and academic and research aptitude. In case of PhD interview panel will assess his research knowledge based on published papers and thesis/dissertation.",
+  "s1_text": "Create your account on the UOL admissions portal and complete your application form. Upload required documents and pay the application fee.",
+  "s4_text": "Successful candidates receive an offer letter. Complete semester enrolment and join orientation."
+ },
+ "extra_blocks": [],
+ "hero": {
+  "m2_value": "22 August 2026",
+  "m3_value": "23 August 2026",
+  "num": "Admissions"
+ },
+ "req": {
+  "c1_text": "Intermediate (FA, FSc, ICom, A-Levels or equivalent) with at least 45% marks. UOL Entry Test is mandatory for an applicant except for CAF-Qualified person.",
+  "c2_text": "16-year bachelor's degree (BS, B.Com Hons or equivalent) in accounting, finance or related field with at least 2.5 CGPA on a 4.0 scale. Minimum 50% on UOL admission test OR 50% on GRE / HAT General",
+  "c3_text": "MS or M.Phil in Accounting & Finance with at least 3.0 CGPA. Research proposal, GRE/HAT (subject) score and interview with the research committee."
+ },
+ "removed_keys": [
+  "process.sub"
+ ],
+ "fee": {
+  "note": "Source: Official Fee Structure 2026, 2027 (School of Accountancy and Finance). Numbers are total tuition across all semesters plus one-time registration. Excludes, professional body fees (ACCA, ICAP, CIMA etc), and hostel charges."
+ }
+}

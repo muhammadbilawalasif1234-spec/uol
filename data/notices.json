@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "title": "Current Class Timetable",
+   "date": "2026-09-01",
+   "category": "Timetable",
+   "description": "Complete class schedule for all undergraduate and postgraduate programs.",
+   "link_url": "https://roadmap.uolcc.edu.pk/",
+   "link_label": "View timetable",
+   "pinned": true
+  },
+  {
+   "title": "Exam Date sheet",
+   "date": "2026-06-03",
+   "category": "Datesheet",
+   "description": "Examination schedule for final-semester assessments across all degree programs.",
+   "link_url": "https://exam.uolcc.edu.pk/date-sheet-final-term-sp-2026/",
+   "link_label": "Open datesheet",
+   "pinned": true
+  },
+  {
+   "title": "Final Transcript-Application Form",
+   "date": "2026-10-18",
+   "category": "Transcript",
+   "description": "Regular Program's Student who have completed their degree program can apply for transcript.",
+   "link_url": "https://docs.google.com/forms/d/e/1FAIpQLSe68Ip8TFp61fMjVVZql7kQyHTjamkcsOFSPJ3AxqORbPlJ5Q/viewform",
+   "link_label": "Open form",
+   "pinned": false
+  },
+  {
+   "title": "Transcript Application for BSCAF and MSFP Students",
+   "date": "2026-07-06",
+   "category": "Result",
+   "description": "Transcript Application for BSCAF and MSFP Students",
+   "link_url": "https://docs.google.com/forms/d/e/1FAIpQLSfG56YL6lvbUBzBmenpq7sok1DJDuhjJy0EafeugnT5gLur4g/viewform",
+   "link_label": "Apply for Transcript",
+   "pinned": false
+  },
+  {
+   "title": "Scholarship Application",
+   "date": "2026-09-10",
+   "category": "Announcement",
+   "description": "Merit and needs-based scholarship applications are now open for Fall 2026 intake.",
+   "link_url": "https://admissions.uol.edu.pk/",
+   "link_label": "Apply for scholarship",
+   "pinned": false
+  }
+ ],
+ "extra_blocks": [],
+ "removed_keys": [
+  "items.4.link_label"
+ ]
+}

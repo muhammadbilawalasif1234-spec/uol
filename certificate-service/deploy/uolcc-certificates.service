@@ -1,0 +1,36 @@
+# systemd unit for the UOLCC certificate service.
+# Install:  sudo cp uolcc-certificates.service /etc/systemd/system/
+[Unit]
+Description=UOLCC certificate verification service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+
+# Secrets live here, NOT in the repository. chmod 600, owned by root.
+EnvironmentFile=/etc/uolcc-certificates.env
+
+WorkingDirectory=/var/www/uolcc.edu.pk/certificate-service/server
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=5
+
+# Hardening: the service needs its data directory and nothing else.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/uolcc-certificates
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

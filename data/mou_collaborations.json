@@ -1,0 +1,139 @@
+{
+ "head": {
+  "kicker": "— 08 / Industry partnerships",
+  "title": "Academia Industry Collaboration.",
+  "sub": "Our students train at Pakistan's leading chartered firms through formal Memorandums of Understanding  gaining real audit, tax and advisory experience long before they graduate."
+ },
+ "items": [
+  {
+   "firm_name": "Arshad Raheem & Co.",
+   "firm_type": "Chartered Accountants",
+   "image": "",
+   "date": "2023-07-31",
+   "signed_by_lsaf": "Mr. Muhammad Maqbool, Dean (LSAF)",
+   "signed_by_partner": "Mr. Arshad Raheem, FCA",
+   "description": "Lahore School of Accountancy & Finance has signed a MoU with Arshad Raheem & Co. Chartered Accountants, where final-year students undertake a year-long professional training programme. The MoU was signed by Mr. Muhammad Maqbool, Dean (LSAF), and Mr. Arshad Raheem, FCA, on behalf of Arshad Raheem & Co."
+  },
+  {
+   "firm_name": "Haroon Malik & Co.",
+   "firm_type": "Chartered Accountants",
+   "image": "",
+   "date": "2023-07-31",
+   "signed_by_lsaf": "Mr. Mehboob Alam, Associate Dean (LSAF)",
+   "signed_by_partner": "Mr. Malik Haroon Ahmad, FCA",
+   "description": "Lahore School of Accountancy & Finance has signed a MoU with Haroon Malik & Co. Chartered Accountants, providing final-year students with a year-long professional training pathway. The MoU was signed by Mr. Mehboob Alam, Associate Dean (LSAF), and Mr. Malik Haroon Ahmad, FCA, on behalf of Haroon Malik & Co."
+  },
+  {
+   "firm_name": "Zahid Jamil & Co.",
+   "firm_type": "Chartered Accountants",
+   "image": "",
+   "date": "2023-07-31",
+   "signed_by_lsaf": "Mr. Muhammad Maqbool, Dean (LSAF)",
+   "signed_by_partner": "Mr. Adeel Anwar, ACA",
+   "description": "Lahore School of Accountancy & Finance has signed a MoU with Zahid Jamil & Co. Chartered Accountants, giving final-year students a year-long professional training opportunity. The MoU was signed by Mr. Muhammad Maqbool, Dean (LSAF), and Mr. Adeel Anwar, ACA, on behalf of Zahid Jamil & Co."
+  }
+ ],
+ "firm_list": {
+  "title": "Our Partner Firms",
+  "lead": "Formal Memorandums of Understanding with leading chartered firms and companies, giving our students structured training placements across audit, tax, advisory and technology.",
+  "firms": [
+   {
+    "name": "Claymore Consultants PVT LTD",
+    "url": "https://claymoreconsultants.com/"
+   },
+   {
+    "name": "An Noor — Accounting, Tax & Advisory",
+    "url": "https://annoor.com.pk/"
+   },
+   {
+    "name": "Crowe Hussain Chaudhury & Co, Chartered Accountants",
+    "url": "https://www.crowe.com/pk"
+   },
+   {
+    "name": "Zahid Jamil & Co.",
+    "url": "https://zahidjamilco.com/"
+   },
+   {
+    "name": "Haroon Malik & Co., Chartered Accountants",
+    "url": "https://mhaglobal.org/"
+   },
+   {
+    "name": "Ilyas Saeed & Co.",
+    "url": "https://ilyassaeed.com/"
+   },
+   {
+    "name": "AthGADLANG Company",
+    "url": "https://pk.athgadlang.com/"
+   },
+   {
+    "name": "Muhammad Abdullah & Company, Chartered Accountants",
+    "url": "https://www.abdullahandco.com/"
+   },
+   {
+    "name": "Zahid Ali Faisal Asjad & Company, Chartered Accountants",
+    "url": "https://zafaca.com/"
+   },
+   {
+    "name": "Sheikh & Chaudhri, Chartered Accountants",
+    "url": "https://www.3ecpa.com/worldwide-office/asia/pakistan/"
+   },
+   {
+    "name": "Noah Technologies PVT LTD",
+    "url": "https://noahtch.com/"
+   },
+   {
+    "name": "1st4connect PVT LTD",
+    "url": "https://www.1st4connect.com/"
+   },
+   {
+    "name": "Iqbal Yasir & Company",
+    "url": "https://www.iy.com.pk/"
+   },
+   {
+    "name": "Kamran Saeed, Chartered Accountants",
+    "url": "https://www.kamranco.com.pk/"
+   },
+   {
+    "name": "Uzair Hammad Faisal & Co., Chartered Accountants",
+    "url": "https://uhf.com.pk/"
+   },
+   {
+    "name": "ASR — Aamir Salman Rizwan, Chartered Accountants",
+    "url": "https://asr-ca.pk/"
+   },
+   {
+    "name": "Majid Mahmood & Co.",
+    "url": "https://mmcompany.co/"
+   },
+   {
+    "name": "TI Associates",
+    "url": "https://www.tiassociates.co/"
+   },
+   {
+    "name": "PEL",
+    "url": "https://pel.com.pk/"
+   },
+   {
+    "name": "Ubaid-ur-Rehman & Co.",
+    "url": ""
+   },
+   {
+    "name": "Audit Simulation",
+    "url": ""
+   },
+   {
+    "name": "Perfect Next (SMC-PVT) LTD",
+    "url": ""
+   },
+   {
+    "name": "Arshad Raheem & Co.",
+    "url": ""
+   },
+   {
+    "name": "Haroon Asim & Company, Chartered Accountants",
+    "url": ""
+   }
+  ]
+ },
+ "extra_blocks": []
+}

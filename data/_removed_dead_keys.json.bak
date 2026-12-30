@@ -1,0 +1,14 @@
+{
+ "data/campaigns.json :: title": "Campaigns",
+ "data/faculty.json :: disclaimer": "Faculty list is updated each semester. For office hours and appointments, contact the school office.",
+ "data/downloads.json :: head": {
+  "kicker": "Downloads",
+  "title": "Forms, fee structures and the prospectus.",
+  "sub": "Everything a prospective student or parent needs to make an informed decision, in one place."
+ },
+ "data/faq.json :: head": {
+  "kicker": "Frequently asked",
+  "title": "Everything you wanted to know.",
+  "sub": "Quick answers about admissions, programs, fees, professional pathways and campus life. If you can't find your question here, get in touch."
+ }
+}

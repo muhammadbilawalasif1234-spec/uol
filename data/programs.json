@@ -1,0 +1,598 @@
+{
+ "items": [
+  {
+   "slug": "bcom-hons",
+   "tier": "Undergraduate",
+   "code": "B.Com (Hons)",
+   "title": "B.Com (Hons.) 4 Years",
+   "short_description": "This four-year honor degree in commerce is an employable qualification which also provide opportunity to pursue MS/MPhil Accounting & Finance, MBA and embedded qualification of the ACCA, ICAP and ICAEW with 8-9 paper exemptions.",
+   "long_description": "The B.Com (Hons) Bachelor's program in Commerce is a four-year program that gives academically successful undergraduates progressing to MS/MPhil degrees in Accounting, Finance, Management Sciences and Commerce. Designed for students aiming at embedded Pathway to Professionals Qualification",
+   "career_prospects": "Global industrial changes are rapid and require competent staff to manage growth in business organisations. The conventional commerce graduates have fallen short in this fast-changing environment, and the University of Lahore has designed these programmes to educate and train students to become productive members of the business management team. The course contents are sufficient to groom graduates for any major division of business. The objective is to produce competent commerce graduates who, having studied an internationally-recognised curriculum, are acknowledged within and outside the country.",
+   "image": "/media/programs/IMG_2926.jpg",
+   "duration_label": "4 years · 8 semesters · HEC 16-year Education",
+   "professional_exemptions": [
+    "8 Papers Exemptions in CA (Pakistan)",
+    "7 Papers Exemptions in CA (UK)",
+    "9 Papers Exemptions in ACCA (UK)",
+    "Upto 8 Papers Exemptions in CIMA (UK)",
+    "7 Papers Exemptions in CIPFA (UK)",
+    "4 Papers Exemptions in CISI (UK)",
+    "Fast track to achieve CPA (USA) within 8 to 12 months"
+   ],
+   "eligibility": [
+    "12 Years of Education, FA, FSc, I.Com or Equivalent with 40% Marks",
+    "B.Com 14 years of education, enrolment in B.COM 5th semester is allowed",
+    "14 years of education holders (BA, BBA, BSc or equivalent), fast-track enrolment in 5th semester after clearing the bridging semester",
+    "UOL Entry Test is mandatory"
+   ],
+   "meta": [
+    {
+     "label": "Duration",
+     "value": "4 Years (8 semesters)"
+    },
+    {
+     "label": "Timing",
+     "value": "Morning · Monday to Friday"
+    },
+    {
+     "label": "Location",
+     "value": "City Campus, Gulberg, Lahore"
+    },
+    {
+     "label": "Recognition",
+     "value": "Higher Education Commission"
+    },
+    {
+     "label": "Pathways",
+     "value": "CA (PAK) · CA (UK) · ACCA · CIMA"
+    },
+    {
+     "label": "Total credit hours",
+     "value": "137"
+    }
+   ],
+   "roadmap_notice": "The detailed roadmap of the program is available to registered students in their student portal."
+  },
+  {
+   "slug": "bsaf",
+   "tier": "Undergraduate",
+   "code": "BS A&F",
+   "title": "BS Accounting & Finance (Honours)",
+   "short_description": "This flagship four-year degree in accounting & finance provides employability and stepping into embedded professional qualifications of CA-PAK and ACCA, with 8-9 paper exemptions. This qualification also provides fast track to CPA-USA, CIA-USA and CIMA-UK.",
+   "long_description": "The BS (Hons) Bachelor program in Accounting and Finance is a four-year program that provide academically successful undergraduate applied knowledge and help them in progressing to respective disciplines and modules including MBA and MS/M.Phil degrees in Accounting, Finance, Management Sciences and Commerce. The program also offers flagship route for students targeting ACCA, CA-ICAP, CA-ICAEW, CFA, CPA-USA, CIA-USA, CIPFA-UK, CIMA-UK.",
+   "career_prospects": "This programme has been designed to develop undergraduate students in applied disciplines of accounting and finance. It focuses on the issues of business accounting and finance so that students can meet the challenges of the corporate world. The program is based on a professional accountancy curriculum that aims to provide required knowledge in respective disciplines and independent bodies. The degree programme also sharpens the ability for further studies, such as MS/M.Phil courses. Students are expected to sustain the rigours of professional education and apply their knowledge in simulated conditions. The course may also be taken to pursue the professional studies of ACA (UK), ACCA (UK), CPA (USA), CFA (USA) and CIA (USA).",
+   "image": "/media/programs/BS-Accounting-Finance-Hons-2026.jpg",
+   "duration_label": "4 years · 8 semesters · HEC 16-year Education",
+   "professional_exemptions": [
+    "8 Papers Exemptions in CA (Pakistan)",
+    "7 Papers Exemptions in CA (UK)",
+    "9 Papers Exemptions in ACCA (UK)",
+    "8 Papers Exemptions in CIMA (UK)",
+    "7 Papers Exemptions in CIPFA (UK)",
+    "Fast track to achieve CPA (USA) within 8 to 12 months"
+   ],
+   "eligibility": [
+    "12 Years of Education, FA, FSc, I.Com or Equivalent with 40% Marks",
+    "ICAP/CAF qualified students eligible for 60 Cr Hr exemptions per HEC notification",
+    "B.Com 14 years of education, enrolment allowed in 5th semester of BS A&F",
+    "14 years of education (BA, BBA, BSc or equivalent), fast-track 5th semester entry after clearing bridging semester",
+    "UOL Entry Test is mandatory"
+   ],
+   "meta": [
+    {
+     "label": "Duration",
+     "value": "4 Years (8 semesters)"
+    },
+    {
+     "label": "Timing",
+     "value": "Morning · Monday to Friday"
+    },
+    {
+     "label": "Location",
+     "value": "City Campus, Gulberg, Lahore"
+    },
+    {
+     "label": "Recognition",
+     "value": "Higher Education Commission"
+    },
+    {
+     "label": "Total credit hours",
+     "value": "137"
+    }
+   ],
+   "roadmap_notice": "The detailed roadmap of the program is available to registered students in their student portal."
+  },
+  {
+   "slug": "bsibf",
+   "tier": "Undergraduate",
+   "code": "BS IBF",
+   "title": "BS Islamic Banking & Finance",
+   "short_description": "This 4-year program provides a strong integration of Shariah principles with modern financial practices, delivering a rigorous curriculum. The program is meant to enable graduates to meet the growing demand for skilled professionals in both local and global Islamic finance markets while upholding ethical and sustainable financial practices.",
+   "long_description": "A specialised four-year programme in Shari'ah-compliant finance. Curriculum covers Islamic accounting, Sukuk structuring, Takaful, Islamic capital markets, Shari'ah governance, and conventional finance for context.",
+   "career_prospects": "The 4-year BS Islamic Banking and Finance program offered by the The University of Lahore is distinguished by its strong integration of Shariah principles with modern financial practices, delivering a rigorous curriculum that combines Islamic jurisprudence, contemporary banking operations, risk management, and financial innovation. The program is further strengthened by industry-aligned coursework, experienced faculty, and practical exposure through case studies and industry linkages, enabling graduates to meet the growing demand for skilled professionals in both local and global Islamic finance markets while upholding ethical and sustainable financial practices.",
+   "image": "/media/programs/BS-Islamic-Banking.jpg",
+   "duration_label": "4 years · 8 semesters · HEC 16-year Education",
+   "professional_exemptions": [
+    "Exemptions available subject to professional body criteria",
+    "Fast track to achieve CPA-USA within 8-12 months",
+    "Direct progression to MS / M.Phil in Islamic Finance"
+   ],
+   "eligibility": [
+    "12 Years of Education, FA, FSc, I.Com or Equivalent with 40% Marks",
+    "14 years of education (BA, BBA, BSc or equivalent), fast-track 5th semester entry after clearing bridging semesterB.Com 14 years of education, enrolment allowed in 5th semester of BS A&FUOL Entry Test is mandatory."
+   ],
+   "meta": [
+    {
+     "label": "Duration",
+     "value": "4 Years (8 semesters)"
+    },
+    {
+     "label": "Timing",
+     "value": "Morning · Monday to Friday"
+    },
+    {
+     "label": "Location",
+     "value": "City Campus, Gulberg, Lahore"
+    },
+    {
+     "label": "Recognition",
+     "value": "Higher Education Commission"
+    },
+    {
+     "label": "Careers",
+     "value": "Islamic Banks · Takaful · Sukuk · Shari'ah Advisory"
+    },
+    {
+     "label": "Total credit hours",
+     "value": "137"
+    }
+   ],
+   "roadmap_notice": "The detailed roadmap of the program is available to registered students in their student portal."
+  },
+  {
+   "slug": "bstax",
+   "tier": "Undergraduate",
+   "code": "BS Taxation",
+   "title": "BS (Hons) Taxation",
+   "short_description": "The 4-year BS Taxation program is designed to develop comprehensive expertise in tax laws, compliance, and strategic tax planning within both national and international contexts. The program equips students to pursue successful careers in public practice, corporate tax departments, and regulatory bodies, while staying adaptable to the dynamic landscape of taxation.",
+   "long_description": "The BS (Hons) Bachelor program in Taxation is a four-year program that gives academically successful undergraduates the opportunity to pursue MBA and M.Phil degrees in Accounting, Taxation, Finance, Management Sciences and Commerce. The programme offers eleven specialisations for students interested in completing the honours route.",
+   "career_prospects": "The BS Taxation program is designed to develop comprehensive expertise in tax laws, compliance, and strategic tax planning within both national and international contexts. It offers a well-rounded curriculum covering income tax, sales tax, corporate taxation, and regulatory frameworks, complemented by practical training in tax return preparation, audits, and advisory services. The program focuses on cultivating analytical skills, ethical practices, and evolving fiscal policies thought leadership.",
+   "image": "/media/programs/BS-Tax.jpg",
+   "duration_label": "4 years · 8 semesters · HEC 16-year Education",
+   "professional_exemptions": [
+    "Exemptions available subject to professional body criteria",
+    "8 Papers Exemptions in CA (UK)",
+    "9 Papers Exemptions in ACCA (UK)",
+    "Up to 11 Papers Exemptions in CIMA (UK)",
+    "7 Papers Exemptions in CIPFA (UK)",
+    "Fast track to achieve CPA (USA) within 8 to 12 months"
+   ],
+   "eligibility": [
+    "12 Years of Education, FA, FSc, I.Com or Equivalent with 40% Marks",
+    "B.Com 14 years of education, enrolment in 5th semester of BS allowed",
+    "14 years of education (BA, BBA, BSc or equivalent), fast-track 5th semester entry after clearing bridging semester",
+    "UOL Entry Test is mandatory"
+   ],
+   "meta": [
+    {
+     "label": "Duration",
+     "value": "4 Years (8 semesters)"
+    },
+    {
+     "label": "Timing",
+     "value": "Morning · Monday to Friday"
+    },
+    {
+     "label": "Location",
+     "value": "City Campus, Gulberg, Lahore"
+    },
+    {
+     "label": "Recognition",
+     "value": "Higher Education Commission"
+    },
+    {
+     "label": "Total credit hours",
+     "value": "137"
+    }
+   ],
+   "objectives": [
+    "Education in direct and indirect taxes and international taxes, and the award of professional qualifications in these disciplines to students and industry executives.",
+    "Applied training and professional development courses in taxation, fiscal matters, corporate laws, finance and other business-related subjects.",
+    "Consultation, suggestions and feedback to Federal and Provincial Governments in the formulation of budgets and fiscal policies.",
+    "Developing regard for discipline, better morals, integrity, academic and practical knowledge among tax professionals to perform tax-related services with due care, responsibility and professional ethics."
+   ],
+   "roadmap_notice": "The detailed roadmap of the program is available to registered students in their student portal."
+  },
+  {
+   "slug": "bsaf-caf",
+   "tier": "Undergraduate",
+   "code": "BS A&F (CAF)",
+   "title": "BS A&F CAF/CA-Qualified",
+   "short_description": "This program enables CAF & CA-qualified persons to pursue BS (Hons.) accounting & finance  with direct entry in 5th semester. This degree can be completed in two years including one year of industry experience.",
+   "long_description": "The BS (Hons) Bachelor program in Accounting and Finance is a four-year program that gives academically successful undergraduates progressing to respective disciplines and modules including MS/MPhil MBA and M.Phil degrees. This specialised pathway is designed for chartered accountants and students who have completed the ICAP-CAF level pursuing their CA Designation while gaining the academic depth and credentials of a four-year university degree. Graduates may pursue CPA (Canada), MPhil/PhD programs.",
+   "career_prospects": "This programme has been designed to develop undergraduate students in applied disciplines of accounting and finance. It focuses on the issues of business accounting and finance so that students can meet the challenges of the corporate world. The course is based on a professional accountancy curriculum providing the required knowledge in respective disciplines and from independent bodies. Graduates may pursue ACA (UK), ACCA (UK), CPA (USA), CFA (USA) and CIA (USA).",
+   "image": "/media/programs/BS-AF-CAF-CA-Qualified.jpg",
+   "duration_label": "2 years · 4 semesters · HEC 16-year Education",
+   "professional_exemptions": [
+    "Exemptions available subject to professional body criteria",
+    "8 Papers Exemptions in CA (UK)",
+    "9 Papers Exemptions in ACCA (UK)",
+    "Up to 11 Paper Exemptions in CIMA (UK)",
+    "7 Papers Exemptions in CIPFA (UK)",
+    "Fast track to achieve CPA (USA) within 8 to 12 months"
+   ],
+   "eligibility": [
+    "ICAP Members or CAF Qualified Students"
+   ],
+   "meta": [
+    {
+     "label": "Duration",
+     "value": "Direct entry to 5th semester"
+    },
+    {
+     "label": "Timing",
+     "value": "Hybrid Mode (Mon-Sat)"
+    },
+    {
+     "label": "Location",
+     "value": "City Campus, Gulberg, Lahore"
+    },
+    {
+     "label": "Recognition",
+     "value": "Higher Education Commission"
+    },
+    {
+     "label": "Outcome",
+     "value": "BS degree + preserved CA route"
+    },
+    {
+     "label": "Total credit hours",
+     "value": "78"
+    }
+   ],
+   "roadmap_notice": "The detailed roadmap of the program is available to registered students in their student portal."
+  },
+  {
+   "slug": "bcom-adp",
+   "tier": "Undergraduate",
+   "code": "B.Com ADP",
+   "title": "B.COM ADP – 2 Years",
+   "short_description": "This 2 Year degree in commerce which is focused and employable qualification or a stepping stone into four-year B.COM (Hons.), BS (Hons.) Accounting & Finance and professional qualifications.",
+   "long_description": "The B.Com (ADP) programme appeals to individuals looking for an accelerated pathway into the workforce, intending to pursue a four-year degree afterwards, or seeking to explore various specialisations to gain clarity in their career aspirations.",
+   "career_prospects": "Global industrial changes are rapid and require competent staff to manage growth in business organisations. The conventional commerce graduates have fallen short in this fast-changing environment, and the University of Lahore has designed this foundational program (ADP) to educate and train students to become productive members of the business management support team.",
+   "image": "/media/programs/IMG_2926.jpg",
+   "duration_label": "2 years · 4 semesters · HEC 14-year equivalent",
+   "professional_exemptions": [
+    "Foundation-level exemptions in ACCA, CA (Pakistan) and CIMA",
+    "Exemptions available subject to professional body requirements"
+   ],
+   "eligibility": [
+    "12 Years of Education, FA, FSc, ICS, or Equivalent with minimum 40% MarksUOL Entry test is mandatory."
+   ],
+   "meta": [
+    {
+     "label": "Duration",
+     "value": "2 Years (4 semesters)"
+    },
+    {
+     "label": "Timing",
+     "value": "Morning · Monday to Friday"
+    },
+    {
+     "label": "Location",
+     "value": "City Campus, Gulberg, Lahore"
+    },
+    {
+     "label": "Recognition",
+     "value": "Higher Education Commission"
+    },
+    {
+     "label": "Onward path",
+     "value": "bridging in to BS programs"
+    },
+    {
+     "label": "Total credit hours",
+     "value": "70"
+    }
+   ],
+   "roadmap_notice": "The detailed roadmap of the program is available to registered students in their student portal."
+  },
+  {
+   "slug": "msaf",
+   "tier": "Postgraduate",
+   "code": "MS A&F",
+   "title": "MS Accounting & Finance",
+   "short_description": "Research-led Master's with specialisation tracks in Audit, Finance & Investment, or Forensic Accounting. Professional accountants such as chartered accountants, ICMA and ACCA can complete this degree program within 1.5 years.",
+   "long_description": "MS Accounting and Finance is a 1.5-2 year programme offered to students holding recognized professional qualification, MSc, M.Com or BS (Hons), B.Com (Hons), BBA (Hons) in Accounting, Finance or Commerce, to broaden their knowledge in the research field of Accounting, Finance or Commerce.",
+   "career_prospects": "This programme has been designed to provide students with versatile skills and knowledge in Financial Accounting, Management Accounting, Taxation, Strategic Financial Management, Business Planning and Human Resource Management. The programme aims to prepare graduates for teaching at universities or college level, or to carry out research work in the field of Accounting, Finance and Auditing. This program entitles the graduates for direct entry into PhD program.",
+   "image": "/media/programs/MS-Accounting-and-Finance-2026b.jpg",
+   "duration_label": "2 years · 4 semesters · 33 credit hours · Pre-Doctoral- Thesis",
+   "professional_exemptions": [
+    "Exemptions available subject to professional bodies criteria",
+    "Fast track to achieve CPA-USA within 8-12 months"
+   ],
+   "eligibility": [
+    "16 years of education / 4-year programme (≥120 credit hours) in the relevant field",
+    "Minimum 2.00/4.00 CGPA (semester system) or 2nd division / 45% marks (annual system)",
+    "Off-discipline applicants must clear 2-3 deficiency courses (6-9 credit hours), as determined by the admission committee",
+    "Minimum 50% on UOL admission test OR 50% on GRE / HAT General",
+    "Successful interview with the department"
+   ],
+   "meta": [
+    {
+     "label": "Duration",
+     "value": "2 Years (4 semesters)"
+    },
+    {
+     "label": "Total credit hours",
+     "value": "33 total"
+    },
+    {
+     "label": "Timing",
+     "value": "Evening - Friday, Saturday & Sunday"
+    },
+    {
+     "label": "Location",
+     "value": "City Campus, Gulberg, Lahore"
+    },
+    {
+     "label": "Recognition",
+     "value": "Higher Education Commission"
+    },
+    {
+     "label": "Specialisations",
+     "value": "Audit · Finance & Investment · Forensic Accounting"
+    }
+   ],
+   "roadmap_notice": "The detailed roadmap of the program is available to registered students in their student portal."
+  },
+  {
+   "slug": "mphil",
+   "tier": "Postgraduate",
+   "code": "M.Phil A&F",
+   "title": "M.Phil in Accounting & Finance",
+   "short_description": "A Strong Research-focused programme bridging Master's study and doctoral research, for those intending to pursue a PhD or join academia.",
+   "long_description": "M.Phil Accounting/Finance is a 2-year programme offered to students holding recognized professional qualification M.Sc, M.Com or BS Hons, B.Com Hons, BBA Hons in Accounting, Finance or Commerce, to broaden their knowledge in the field of Accounting, Finance or Commerce. Specialisation tracks are available in Accounting and Finance disciplines.",
+   "career_prospects": "This programme has been designed to provide students with versatile skills and knowledge in Financial Accounting, Management Accounting, Taxation, Strategic Financial Management and Business Planning. The programme aims to prepare graduates for teaching at universities or college level, or to carry out research work in the field of Accounting, Finance and Auditing. This programme provides direct progression to PhD Accounting & Finance.",
+   "image": "/media/programs/M.Phil.jpg",
+   "duration_label": "2 years · 4 semesters- 38 credit hours · Pre-Doctoral-Thesis",
+   "professional_exemptions": [
+    "Exemptions available subject to professional bodies criteria.",
+    "Fast track to achieve CPA-USA within 8-12 months"
+   ],
+   "eligibility": [
+    "16 years of education / 4-year programme (≥120 credit hours) in the relevant field",
+    "Minimum 2.00/4.00 CGPA (semester system) or 2nd division / 45% marks (annual system)",
+    "Off-discipline applicants must clear 2-3 deficiency courses (6-9 credit hours)",
+    "Minimum 50% on UOL admission test OR 50% on GRE / HAT General",
+    "Successful interview with the department"
+   ],
+   "meta": [
+    {
+     "label": "Duration",
+     "value": "2 Years"
+    },
+    {
+     "label": "Timing",
+     "value": "Evening, Weekend (Fri, Sat & Sun)"
+    },
+    {
+     "label": "Location",
+     "value": "Lahore Campus"
+    },
+    {
+     "label": "Recognition",
+     "value": "Higher Education Commission"
+    },
+    {
+     "label": "Total credit hours",
+     "value": "38"
+    },
+    {
+     "label": "Specialisations",
+     "value": "Accounting · Finance · Taxation"
+    }
+   ],
+   "specialisations": [
+    {
+     "track": "Taxation",
+     "label": "Taxation",
+     "courses": [
+      "Advanced Taxation",
+      "Applied Taxation",
+      "Principles of International Taxation"
+     ]
+    },
+    {
+     "track": "Finance",
+     "label": "Finance",
+     "courses": [
+      "Investment Planning and Management",
+      "Portfolio Management",
+      "Derivatives"
+     ]
+    },
+    {
+     "track": "Accounting",
+     "label": "Accounting",
+     "courses": [
+      "Advanced Corporate Reporting",
+      "Taxation",
+      "Advanced Auditing and Assurance"
+     ]
+    }
+   ],
+   "roadmap_notice": "The detailed roadmap of the program is available to registered students in their student portal."
+  },
+  {
+   "slug": "phd",
+   "tier": "Doctoral",
+   "code": "PhD A&F",
+   "title": "PhD in Accounting & Finance",
+   "short_description": "The program is designed to cultivate advanced research, analytical expertise, and thought leadership in the fields of accounting, finance, and related disciplines by scholars who aim to contribute to knowledge creation and evidence-based decision-making in the financial world.",
+   "long_description": "The PhD in Accounting & Finance program is designed to cultivate advanced research, analytical expertise, and thought leadership in the fields of accounting, finance, and related disciplines. It offers a rigorous blend of theoretical foundations and empirical research methodologies, enabling scholars to critically examine complex financial systems, corporate governance, capital markets, and emerging global issues.",
+   "career_prospects": "With strong faculty mentorship, access to research resources, and emphasis on publication-quality work, the program prepares graduates for impactful careers in academia, policy-making, and high-level professional practice, contributing to knowledge creation and evidence-based decision-making in the financial world.",
+   "image": "/media/programs/Ph.D.jpg",
+   "duration_label": "3-5 years ·56 Credit Hours · Thesis & Defense",
+   "professional_exemptions": [],
+   "eligibility": [
+    "MS / M.Phil in relevant field with minimum 3.00/4.00 CGPA",
+    "GRE / HAT subject test or equivalent",
+    "Research proposal accepted by the department",
+    "Successful interview with the doctoral committee"
+   ],
+   "meta": [
+    {
+     "label": "Duration",
+     "value": "3–5 Years"
+    },
+    {
+     "label": "Format",
+     "value": "Coursework + Thesis + Defense"
+    },
+    {
+     "label": "Location",
+     "value": "City Campus, Gulberg, Lahore"
+    },
+    {
+     "label": "Recognition",
+     "value": "Higher Education Commission"
+    },
+    {
+     "label": "Total credit hours",
+     "value": "56"
+    },
+    {
+     "label": "Research clusters",
+     "value": "IFRS · Islamic Finance · ESG · Audit Quality"
+    }
+   ],
+   "roadmap_notice": "The detailed roadmap of the program is available to registered students in their student portal."
+  }
+ ],
+ "groups": [
+  {
+   "key": "Undergraduate",
+   "title": "Bachelor's programs.",
+   "intro": "Four-year degrees built for students entering after intermediate. Each program leads into a distinct professional pathway."
+  },
+  {
+   "key": "Postgraduate",
+   "title": "Master programs.",
+   "intro": "Research-intensive Master degree for graduates aiming at advanced practice or academia."
+  },
+  {
+   "key": "Doctoral",
+   "title": "The PhD.",
+   "intro": "A doctoral degree for the scholars who will shape the field."
+  }
+ ],
+ "extra_blocks": [],
+ "removed_keys": [
+  "items.2.meta.4.label",
+  "items.2.meta.4.value",
+  "items.2.professional_exemptions.2",
+  "items.0.meta.4.label",
+  "items.0.meta.4.value",
+  "items.0.professional_exemptions.5",
+  "items.0.roadmap_title_suffix",
+  "items.1.roadmap_title_suffix",
+  "items.3.professional_exemptions.4",
+  "items.3.professional_exemptions.2",
+  "items.3.professional_exemptions.1",
+  "items.3.objectives_title",
+  "items.3.objectives.0",
+  "items.3.objectives.1",
+  "items.3.objectives.2",
+  "items.3.objectives.3",
+  "items.3.roadmap_title_suffix",
+  "items.4.meta.4.label",
+  "items.4.meta.4.value",
+  "items.4.professional_exemptions.4",
+  "items.4.professional_exemptions.2",
+  "items.4.professional_exemptions.1",
+  "items.4.roadmap_title_suffix",
+  "items.5.meta.4.label",
+  "items.5.meta.4.value",
+  "items.5.roadmap_title_suffix",
+  "items.6.roadmap_title_suffix",
+  "items.6.meta.5.label",
+  "items.6.meta.5.value",
+  "items.8.meta.5.label",
+  "items.8.meta.5.value",
+  "items.8.roadmap_title_suffix",
+  "items.0.professional_exemptions.4",
+  "items.0.code",
+  "items.0.roadmap_frame_label",
+  "items.1.roadmap_frame_label",
+  "items.1.code",
+  "items.2.roadmap_title_suffix",
+  "items.5.roadmap_frame_label",
+  "items.4.professional_exemptions.3",
+  "items.4.roadmap_frame_label",
+  "items.3.roadmap_frame_label",
+  "items.6.roadmap_frame_label",
+  "items.7.meta.5.label",
+  "items.7.meta.5.value",
+  "items.7.roadmap_frame_label",
+  "items.7.roadmap_title_suffix",
+  "items.7.specialisations_title",
+  "items.7.specialisation_labels.Taxation",
+  "items.7.specialisations.Taxation.0",
+  "items.7.specialisations.Taxation.1",
+  "items.7.specialisations.Taxation.2",
+  "items.7.specialisations.Finance.2",
+  "items.7.specialisations.Finance.1",
+  "items.7.specialisations.Finance.0",
+  "items.7.specialisation_labels.Finance",
+  "items.7.specialisation_labels.Accounting",
+  "items.7.specialisations.Accounting.0",
+  "items.7.specialisations.Accounting.1",
+  "items.7.specialisations.Accounting.2",
+  "items.8.code",
+  "items.3.professional_exemptions.3",
+  "items.5.professional_exemptions.0",
+  "items.6.professional_exemptions.1",
+  "items.8.roadmap_empty_after",
+  "items.8.roadmap_empty_link"
+ ],
+ "exemption_links": [
+  {
+   "match": "CA (Pakistan)",
+   "url": "https://icap.org.pk/students/learning-providers/icap-linkages-with-universities/sdai-rdai/"
+  },
+  {
+   "match": "CA (UK)",
+   "url": "https://www.icaew.com/students/exams/credit-for-prior-learning"
+  },
+  {
+   "match": "ACCA",
+   "url": "https://www.accaglobal.com/pk/en/help/exemptions-calculator.html"
+  },
+  {
+   "match": "CIMA",
+   "url": "https://www.aicpa-cima.com/exemption-calculator/professional"
+  },
+  {
+   "match": "CIPFA",
+   "url": "https://www.cipfa.org/qualifications/exemptions"
+  },
+  {
+   "match": "CISI",
+   "url": "https://www.cisi.org/cisiweb2/cisi-website/why-choose-a-CISI-qualification/qualifications-policies-procedures"
+  },
+  {
+   "match": "CPA",
+   "url": ""
+  },
+  {
+   "match": "CMA",
+   "url": ""
+  },
+  {
+   "match": "CIA",
+   "url": ""
+  }
+ ],
+ "exemption_link_fallback": "/exemptions.html"
+}

@@ -1,0 +1,121 @@
+{
+ "s01": {
+  "t01": "Home",
+  "t02": "About",
+  "t03": "About LSAF",
+  "t04": "A school built on",
+  "t05": "rigour, mentorship",
+  "t06": ", and the belief that finance is a craft.",
+  "t07": "For decades the Lahore School of Accountancy & Finance has taught the Chartered Accountants, Graduates, Postgraduates playing role as accounting & finance professional, financial analyst, academicians.",
+  "t08": "Established",
+  "t09": "Since 2002",
+  "t10": "Location",
+  "t11": "Gulberg III, Lahore",
+  "t12": "Programs",
+  "t13": "9 degrees · BS · MS · PhD",
+  "t14": "Accreditations",
+  "t15": "HEC, ACCA, CA-(ICAP), CA-(ICAEW), CIMA-UK, CIPFA-UK"
+ },
+ "s02": {
+  "t01": "Our purpose is to develop future-ready accountants and finance professionals who combine technical excellence, ethical leadership, and intellectual curiosity to shape the institutions they serve.",
+  "t02": "Lahore School of Accountancy & Finance (LSAF) is the dedicated school of accountancy and finance at the University of Lahore. We combine the rigour of a research-led university with the practical orientation of professional bodies, ACCA, CA-ICAP, CA-ICAEW, CIPFA-UK, CMA-USA, CPA-USA and CIMA-UK into a single, coherent academic experience."
+ },
+ "s03": {
+  "t01": "02 / Our vision/mission",
+  "t02": "Educating",
+  "t03": "leaders",
+  "t04": "who shape the future of finance.",
+  "t05": "At the University of Lahore, we stand on the visionary foundation laid by our esteemed founders, whose dedication and foresight have shaped this institution into a beacon of learning and excellence. Our commitment is to equip students, with the skills, knowledge, and ethical foundation to tackle global challenges and drive sustainable progress. We believe in fostering an atmosphere of curiosity, collaboration, and excellence that shapes responsible global citizens",
+  "t06": "OUR MISSION",
+  "t07": "Pursue and deliver academic excellence in every aspect of our endeavours",
+  "t08": "Produce graduates to become future ready leaders through lifelong learning experience",
+  "t09": "Reinforce the culture of research, innovation and commercialisation",
+  "t10": "Improve sustainability of the ecosystem which is vital for ensuring social and environmental wellbeing of society"
+ },
+ "s04": {
+  "t01": "03 / The values",
+  "t02": "Four commitments.",
+  "t03": "Held without compromise.",
+  "t04": "Rigour",
+  "t05": "Standard above shortcut",
+  "t06": "Our students earn their grades. We teach the technical contents professionals are expected to know, and we hold a standard that mirrors industry practices",
+  "t07": "Mentorship",
+  "t08": "Small cohorts. Real attention.",
+  "t09": "Faculty know our students by name. The mentor-student relationship is the heart of how we teach.",
+  "t10": "Relevance",
+  "t11": "Built with industry",
+  "t12": "Curriculum is reviewed against ACCA, CA and CFA syllabi every year. New modules, like AI & Data Analytics, ESG and Sustainability are added in all degree programs",
+  "t13": "Integrity",
+  "t14": "A profession built on trust",
+  "t15": "Finance runs on trust. We teach ethics as embedded in various subjects"
+ },
+ "s05": {
+  "t01": "04 / Affiliations",
+  "t02": "Recognised by the bodies that",
+  "t03": "matter.",
+  "t04": "Our programs are accredited by the Higher Education Commission of Pakistan and aligned with the world’s leading professional bodies.",
+  "t05": "HEC",
+  "t06": "Higher Education Commission, Pakistan",
+  "t07": "Every program is HEC-recognised, ensuring degrees that are accepted nationally and internationally for employment, professional registration and further study.",
+  "t08": "ACCA",
+  "t09": "Association of Chartered Certified Accountants (ACCA)",
+  "t10": "BS A&F graduates receive up to 9 paper exemption",
+  "t11": "ICAP",
+  "t12": "Institute of Chartered Accountants of Pakistan",
+  "t13": "Curriculum mapped to CA Pathway with 8-paper exemptions in PRC & CAF-Level.",
+  "t14": "ICAEW",
+  "t15": "Institute of Chartered Accountants England & Wales (ICAEW)",
+  "t16": "BS A&F graduates receive 8 out of 14 paper exemptions",
+  "t17": "CIMA-UK",
+  "t18": "The Chartered Institute of Management Accountants (CIMA-UK)",
+  "t19": "BS A&F graduates receive 8 out 11 paper exemptions",
+  "t20": "CIPFA-UK",
+  "t21": "Chartered Institute of Public Finance and Accountancy (CIPFA-UK)",
+  "t22": "BS A&F graduates receive 7 out of 12 paper exemptions",
+  "acca_link": "https://www.accaglobal.com/pk/en/help/exemptions-calculator.html",
+  "icap_link": "https://icap.org.pk/students/learning-providers/icap-linkages-with-universities/sdai-rdai/",
+  "icaew_link": "https://www.icaew.com/students/exams/credit-for-prior-learning",
+  "cima_link": "https://www.aicpa-cima.com/exemption-calculator/professional",
+  "cipfa_link": "https://www.cipfa.org/qualifications/exemptions",
+  "link_label": "Check your exemptions"
+ },
+ "s07": {
+  "t01": "Now accepting admissions for Spring 2027",
+  "t02": "Become the next",
+  "t03": "generation.",
+  "t04": "Whether you’re joining straight after intermediate or returning for a research degree, there’s a path at LSAF for you.",
+  "t05": "Apply Now"
+ },
+ "extra_blocks": [
+  {
+   "section": "s03",
+   "type": "h3",
+   "text": "OUR VISION"
+  }
+ ],
+ "removed_keys": [],
+ "text_overrides": [
+  {
+   "key": "s05.t13",
+   "size": "s",
+   "role": ""
+  },
+  {
+   "key": "s04.t03",
+   "size": "l"
+  }
+ ],
+ "card_styles": [
+  {
+   "key": "s05.t11",
+   "size": "s"
+  }
+ ],
+ "layout_moves": [
+  {
+   "item": "extra:0",
+   "target": "key:s03.t05",
+   "pos": "before"
+  }
+ ]
+}

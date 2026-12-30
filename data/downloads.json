@@ -1,0 +1,34 @@
+{
+ "groups": [
+  {
+   "name": "Admissions documents",
+   "items": [
+    {
+     "title": "UOL Prospectus 2026-27",
+     "description": "Complete programmes catalogue alongwith admissions process.",
+     "category": "Prospectus",
+     "file_url": "https://uol.edu.pk/UOL-Prospectus-2026-27.pdf",
+     "file_size": "PDF · uol.edu.pk",
+     "icon": "prospectus"
+    },
+    {
+     "title": "Fee Structure 2026, 2027 (Official)",
+     "description": "Each program's fee breakdown including registration and tuition fee",
+     "category": "Fee Structure",
+     "file_url": "/media/downloads/Fee-Structure-2026-2027-LSAF.pdf",
+     "file_size": "PDF, 162 KB",
+     "icon": "fees"
+    },
+    {
+     "title": "Certificate Download",
+     "description": "Search for your certificate using your name and registration number, then download it.",
+     "category": "Certificates",
+     "file_url": "/certificates.html",
+     "file_size": "Verify & download",
+     "icon": "generic"
+    }
+   ]
+  }
+ ],
+ "extra_blocks": []
+}

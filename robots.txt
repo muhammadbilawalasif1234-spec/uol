@@ -1,0 +1,11 @@
+# LSAF, University of Lahore
+# https://uolcc.edu.pk/
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /media/uploads/
+Disallow: /certificates-admin.html
+Disallow: /certificate-service/
+
+Sitemap: https://uolcc.edu.pk/sitemap.xml

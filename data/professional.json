@@ -1,0 +1,215 @@
+{
+ "intro": {
+  "title": "Built for chartered pathways.",
+  "lead": "Every LSAF degree is designed to bridge into a globally recognised professional qualification. From ICAEW and CIPFA-UK to CPA, CMA, CIA and Enrolled Agent in the USA, our curriculum maps directly onto the syllabi of the world's leading accounting and finance bodies, so the work you do here counts twice.",
+  "kicker": "/ professional QUALIFICATION"
+ },
+ "qualifications": [
+  {
+   "slug": "acca",
+   "code": "CA",
+   "country": "ICAEW",
+   "full_name": "The Institute of Chartered Accountants in England and Wales (CA-ICAEW)",
+   "summary": "Chartered accountants are talented, ethical and committed professionals. ICAEW represents more than 211,600 members and students around the world. 81 of the top 100 global brands employ ICAEW Chartered Accountants.",
+   "long_description": "Founded in 1880, ICAEW has a long history of serving the public interest and we continue to work with governments, regulators and business leaders globally. And, as a world-leading improvement regulator, we supervise and monitor more than 11,500 firms, holding them, and all ICAEW members and students, to the highest standards of professional competency and conduct.",
+   "image": "",
+   "highlights": [
+    "Recognised in 180+ countries",
+    "Up to 9 paper exemptions from BS A&F",
+    "Big Four entry route",
+    "Strategic Business Leader · Advanced Audit · Tax pathway"
+   ],
+   "official_url": "https://www.icaew.com/",
+   "logo": "/media/logos/icaew.png"
+  },
+  {
+   "slug": "ca-icap",
+   "code": "CIPFA",
+   "country": "UK",
+   "full_name": "Chartered Institute of Public Finance & Accountancy (CIPFA-UK)",
+   "summary": "The only global professional body specialising in public finance. Active partnership with University of Lahore for capacity building of Pakistan's public sector experts.",
+   "long_description": "CIPFA was established in 1885 and is the only global professional accounting body specialising in the public sector. A member of the International Federation of Accountants (IFAC), CIPFA works closely with public sector organisations across the UK and with international bodies such as the UN, World Bank, IMF and the European Commission. CIPFA has a strong presence in Pakistan: a landmark capacity-building project with the Department of the Auditor General of Pakistan is being delivered in partnership with the University of Lahore - including the CIPFA Professional Accountancy Qualification for 150 key officers and thematic audit training for a further 800 officers.",
+   "image": "",
+   "highlights": [
+    "Pakistan's premier accounting body",
+    "5 MoU chartered firm partners",
+    "Year-long structured training placement",
+    "60 Cr Hr exemption per HEC for CAF route"
+   ],
+   "official_url": "https://www.cipfa.org/",
+   "logo": "/media/logos/cipfa.png",
+   "flyer": "/media/flyers/CIPFA-UK-ICAEW-Flyer.jpg",
+   "flyer_label": "View CIPFA Flyer"
+  },
+  {
+   "slug": "cima",
+   "code": "CPA",
+   "country": "USA",
+   "full_name": "Certified Public Accountant (CPA-USA)",
+   "summary": "Specialist qualification in management accounting and business finance. CIMA grants exemptions to LSAF graduates and post-graduates.",
+   "long_description": "The United States Certified Public Accountant (U.S. CPA) is one of the world’s most recognized accounting designations, and the only license to practice public accounting in the U.S. A CPA qualification can open up unlimited possibilities for your worldwide career regardless of where you are. After becoming CPA US one can gain without any further examination the membership of Institute of Chartered Accountants of Scotland, Chartered Accountants Ireland, CPA Canada, CA Australia and CPA Hong Kong under MRA signed between these institutes, AICPA, NASBA and IQAB. LSAF offers counselling on the process to become US-CPA and study package for this program in partnership with Becker Professional Education",
+   "image": "",
+   "highlights": [
+    "Specialism: management accounting",
+    "Leads to CGMA designation",
+    "Exemptions for LSAF graduates",
+    "Strong industry / employer focus"
+   ],
+   "official_url": "https://www.aicpa-cima.com/",
+   "logo": "/media/logos/aicpa-cpa.png",
+   "flyer": "/media/flyers/CPA-USA-Flyer.jpg",
+   "flyer_label": "View CPA Flyer"
+  },
+  {
+   "slug": "cfa",
+   "code": "CMA",
+   "country": "USA",
+   "full_name": "Certified Management Accountant (CMA-USA)",
+   "summary": "CMA USA (Certified Management Accountant) is a premier global credential for finance and accounting professionals awarded by the Institute of Management Accountants (IMA). The program emphasizes strategic management, budgeting, and financial analysis, and can typically be completed in 6 to 18 months by passing two rigorous exams. LSAF is offers study package for CMA-USA in partnership with Becker Professional Education",
+   "long_description": "The CFA charter, issued by the CFA Institute (USA), is the global gold standard for investment management, financial analysis and portfolio management. The three-level CFA programme covers ethics, quantitative methods, economics, financial reporting, corporate finance, equity, fixed income, derivatives, alternatives and portfolio management. LSAF's BS A&F curriculum is designed so that students have the foundation to attempt CFA Level I in their final year. The school also hosts CFA Society Pakistan industry talks and provides mentorship for students pursuing the charter.",
+   "image": "",
+   "highlights": [
+    "Global gold standard for investment management",
+    "Three levels · approx. 4-year journey",
+    "Final-year students can attempt Level I",
+    "Active CFA Society Pakistan partnership"
+   ],
+   "official_url": "https://www.imanet.org/",
+   "logo": "/media/logos/cma.png",
+   "flyer": "/media/flyers/CMA-USA-Flyer.jpg",
+   "flyer_label": "View CMA Flyer"
+  },
+  {
+   "slug": "aca-icaew",
+   "code": "CIA",
+   "country": "USA",
+   "full_name": "Certified Internal Auditor (CIA-USA)",
+   "summary": "Delivered in Pakistan through LSAF's partnership with Emile Woolf International — one of the UK's most respected ACA tuition providers.",
+   "long_description": "Since 1974, there has only been one internal audit designation that has garnered global recognition, career advancement, and professional credibility - the Certified Internal Auditor® (CIA®) certification. More than 200,000 CIAs from 170 countries have achieved this highly respected global certification. Becoming a CIA is the optimum way to communicate knowledge, skills, and competencies to effectively carry out professional responsibilities for any internal audit services, anywhere in the world. With 50 years of setting the gold standard, earning the CIA credential is investing in gold. CIA is required as one of the main qualification to work on the designation of Head Internal Audit locally or globally.LSAF is the official learning partner of Institute of Internal Audit (IIA-USA) and offers study package for the program of CIA-USA in partnership with Becker Professional Education.",
+   "image": "",
+   "highlights": [
+    "ICAEW chartered designation",
+    "Delivered with Emile Woolf International",
+    "International-standard tuition in Pakistan",
+    "Global mobility for ICAEW members"
+   ],
+   "official_url": "https://www.theiia.org/",
+   "logo": "/media/logos/iia-cia.png",
+   "flyer": "/media/flyers/CIA-USA-Flyer.jpg",
+   "flyer_label": "View CIA Flyer"
+  },
+  {
+   "slug": "icmap",
+   "code": "EA",
+   "country": "USA",
+   "full_name": "Enrolled Agent (EA-USA)",
+   "summary": "Pakistan's premier body for cost and management accounting. LSAF graduates qualify for staged exemptions in the ICMAP curriculum.",
+   "long_description": "The Enrolled Agent (EA) is the highest tax credential awarded by the Internal Revenue Service (IRS), USA. EAs enjoy unlimited practice rights before the IRS, equivalent in scope to US Attorneys and Certified Public Accountants (CPAs), enabling them to represent any taxpayer, handle all types of tax matters, and appear before any IRS office. To earn the EA designation, candidates must successfully complete the three-part Special Enrollment Examination (SEE): Module 1 - Individual Taxation Module 2 - Business Taxation Module 3 - Representation, Practices & ProceduresFrom 1 September 2026, the IRS has officially introduced international remote-proctored examinations, allowing Pakistani professionals to earn this prestigious US qualification without leaving the country. LSAF offers study package for Enrolled Agent-USA in partnership with Becker Professional Education",
+   "image": "",
+   "highlights": [
+    "Pakistan's cost & management accounting body",
+    "Strong industry application focus",
+    "Staged exemptions from LSAF degrees",
+    "Mutual recognition with CIPFA"
+   ],
+   "official_url": "https://www.irs.gov/tax-professionals/enrolled-agents",
+   "logo": "/media/logos/irs-ea.png",
+   "flyer": "/media/flyers/EA-USA-Flyer.jpg",
+   "flyer_label": "View EA Flyer"
+  },
+  {
+   "slug": "cipfa",
+   "code": "ITP",
+   "country": "PAKISTAN",
+   "full_name": "The Institute of Taxation",
+   "summary": "The only global professional body specialising in public finance. Active partnership with University of Lahore for capacity building of Pakistan's public sector auditors.",
+   "long_description": "Institute of Taxation has been established as the first and foremost educational body in Pakistan, which will be playing an active role in promoting education of taxation, fiscal laws and supporting the government’s initiatives for developing tax administration and tax policies in the country. The Institute is deeply committed to lending active support to policymakers in building an efficient and innovative tax system that serves a successful economy and a fair society. The Institute is also committed to developing the tax profession, regulating its members and playing its role in serving the best interests of national taxpayers in a changing world scenario. The Institute’s qualification, Certified Tax Advisor (CTA), is the touchstone in tax and the international mark of excellence in tax advisory.",
+   "image": "",
+   "highlights": [
+    "Global specialist in public finance",
+    "Partnership with Auditor General of Pakistan",
+    "150 officers in current cohort, 800+ planned",
+    "Two pathways: accountancy & audit"
+   ],
+   "official_url": "https://citp.org.pk/",
+   "logo": "/media/logos/institute-of-taxation.png",
+   "flyer": "/media/flyers/CTA-Institute-of-Taxation-Flyer.pdf",
+   "flyer_label": "View CTA Flyer"
+  }
+ ],
+ "contact": {
+  "phone": "+92 42 35870645-47 (Ext: 113) 0336-9993107",
+  "email": "professional.programs@uolcc.edu.pk",
+  "note": "For information on exemptions or admissions to professional pathways, contact the professional certifications desk"
+ },
+ "removed_keys": [
+  "qualifications.0.highlights.2",
+  "qualifications.0.highlights.0",
+  "qualifications.0.exemptions",
+  "qualifications.0.highlights.1",
+  "qualifications.0.highlights.3",
+  "qualifications.1.exemptions",
+  "qualifications.1.highlights.0",
+  "qualifications.1.highlights.2",
+  "qualifications.1.highlights.1",
+  "qualifications.1.highlights.3",
+  "qualifications.2.exemptions",
+  "qualifications.2.highlights.0",
+  "qualifications.2.highlights.2",
+  "qualifications.2.highlights.1",
+  "qualifications.2.highlights.3",
+  "qualifications.2.summary",
+  "qualifications.3.long_description",
+  "qualifications.3.highlights.2",
+  "qualifications.3.highlights.0",
+  "qualifications.3.highlights.3",
+  "qualifications.3.exemptions",
+  "qualifications.3.highlights.1",
+  "qualifications.4.summary",
+  "qualifications.4.exemptions",
+  "qualifications.4.highlights.0",
+  "qualifications.4.highlights.2",
+  "qualifications.4.highlights.3",
+  "qualifications.4.highlights.1",
+  "qualifications.5.exemptions",
+  "qualifications.5.highlights.0",
+  "qualifications.5.highlights.2",
+  "qualifications.5.highlights.1",
+  "qualifications.5.highlights.3",
+  "qualifications.6.summary",
+  "qualifications.6.exemptions",
+  "qualifications.6.highlights.0",
+  "qualifications.6.highlights.2",
+  "qualifications.6.highlights.1",
+  "qualifications.6.highlights.3",
+  "intro.lead",
+  "qualifications.5.summary"
+ ],
+ "extra_blocks": [],
+ "qual_chips": [
+  {
+   "label": "CA-ICAEW"
+  },
+  {
+   "label": "CIPFA-UK"
+  },
+  {
+   "label": "CISI-UK Certifications"
+  },
+  {
+   "label": "CPA-USA"
+  },
+  {
+   "label": "CIA-USA"
+  },
+  {
+   "label": "CMA-USA"
+  },
+  {
+   "label": "Enrolled Agent-USA"
+  },
+  {
+   "label": "The Institute of Taxation"
+  }
+ ]
+}

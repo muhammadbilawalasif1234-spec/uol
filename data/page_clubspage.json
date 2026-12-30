@@ -1,0 +1,339 @@
+{
+ "s01": {
+  "t04": "Clubs & Societies",
+  "t05": "One society, four clubs and an activities support group — run by students, for students."
+ },
+ "s02": {
+  "t01": "01 / Student society & clubs",
+  "t02": "Student Society, Clubs & Activities.",
+  "p01": "The Lahore School of Accountancy & Finance promotes student engagement and personal development through Light of Lahoris, its main student society, four independent student clubs and a dedicated activities support group.",
+  "p02": "These platforms encourage leadership, creativity, teamwork and social responsibility, while giving students real opportunities to build skills and take an active part in campus life."
+ },
+ "s03": {
+  "head_kicker": "02 / Student clubs",
+  "head_title": "Our clubs.",
+  "num01": "01",
+  "name01": "Debate & Dialogue Club",
+  "tag01": "DDC",
+  "desc01": "Promotes public speaking, critical thinking and effective communication through debates, discussions and speaking competitions. Encourages students to express their opinions confidently and engage in constructive dialogue.",
+  "num02": "02",
+  "name02": "Humanity & Wellbeing Club",
+  "tag02": "HWC",
+  "desc02": "Promotes student wellbeing, social responsibility and community engagement through awareness campaigns, charity drives and welfare initiatives. Encourages empathy, volunteerism and a supportive campus environment.",
+  "num03": "03",
+  "name03": "Communications & Branding Club",
+  "tag03": "CBC",
+  "desc03": "Manages the promotion, publicity and digital coverage of university events and student activities. Responsible for social media content, photography, videography, creative campaigns and strengthening the school’s public image.",
+  "num04": "04",
+  "name04": "Games & Sports Club",
+  "tag04": "GSC",
+  "desc04": "Organises indoor and outdoor sports activities, tournaments and recreational competitions. Promotes teamwork, sportsmanship, physical fitness and healthy competition among students.",
+  "num05": "05",
+  "name05": "Arts & Crafts",
+  "tag05": "Activity Support Group",
+  "desc05": "Provides creative and logistical support to all student clubs and the Light of Lahoris Society. Assists with event decorations, stage arrangements, themed displays, creative materials and venue preparation.",
+  "num06": "06",
+  "name06": "Light of Lahoris",
+  "tag06": "Events Organisation Society",
+  "desc06": "Serves as the main society responsible for organising major university events, including La Fiesta, Annual Dinner, Cultural Day, Qawwali Night, orientations and student trips. Also coordinates guest speaker sessions, industrial visits, research colloquiums and Corporate Day activities to enhance student engagement and campus life."
+ },
+ "extra_blocks": [],
+ "members": {
+  "name01": {
+   "club": "Debate & Dialogue Club",
+   "posters": [
+    "/media/clubs/members/debate-dialogue-1.jpg",
+    "/media/clubs/members/debate-dialogue-2.jpg"
+   ],
+   "people": [
+    {
+     "name": "Zeeshan Irshad",
+     "group": "1st"
+    },
+    {
+     "name": "Amina Munir",
+     "group": "2nd"
+    },
+    {
+     "name": "Zulkarnain",
+     "group": "2nd"
+    },
+    {
+     "name": "Zeeshan Zulfiqar",
+     "group": "2nd"
+    },
+    {
+     "name": "Ahtesham",
+     "group": "3rd"
+    },
+    {
+     "name": "Muhaibullah",
+     "group": "4th"
+    },
+    {
+     "name": "Ghania Zia",
+     "group": "5th"
+    },
+    {
+     "name": "Armaghan Abbas",
+     "group": "5th"
+    },
+    {
+     "name": "Shayan Ahmad",
+     "group": "6th"
+    },
+    {
+     "name": "Muhammad Anas",
+     "group": "6th"
+    }
+   ],
+   "patrons": [
+    "Sajjad Mosin"
+   ]
+  },
+  "name02": {
+   "club": "Humanity & Wellbeing Club",
+   "posters": [
+    "/media/clubs/members/humanity-wellbeing-1.jpg",
+    "/media/clubs/members/humanity-wellbeing-2.jpg"
+   ],
+   "people": [
+    {
+     "name": "Ahmed Zafar",
+     "group": "1st"
+    },
+    {
+     "name": "Zainab Hussain",
+     "group": "2nd"
+    },
+    {
+     "name": "Zakria Nawaz",
+     "group": "3rd"
+    },
+    {
+     "name": "Noor e Saba",
+     "group": "4th"
+    },
+    {
+     "name": "Hadeed Waseem Butt",
+     "group": "5th"
+    },
+    {
+     "name": "Afaq Asif",
+     "group": "6th"
+    },
+    {
+     "name": "Hamza Qasim",
+     "group": "6th"
+    }
+   ],
+   "patrons": [
+    "Wassaf Latif"
+   ]
+  },
+  "name03": {
+   "club": "Communications & Branding Club",
+   "posters": [
+    "/media/clubs/members/communications-branding-1.jpg",
+    "/media/clubs/members/communications-branding-2.jpg"
+   ],
+   "people": [
+    {
+     "name": "Jawad Zamir",
+     "group": "1st"
+    },
+    {
+     "name": "Maaz Khan",
+     "group": "2nd"
+    },
+    {
+     "name": "Muhammad Huzaifa Shahzad",
+     "group": "3rd"
+    },
+    {
+     "name": "Sajeel Amber",
+     "group": "3rd"
+    },
+    {
+     "name": "Muhammad Ahmed",
+     "group": "4th"
+    },
+    {
+     "name": "Fiza Asif",
+     "group": "4th"
+    },
+    {
+     "name": "Intisam Butt",
+     "group": "5th"
+    },
+    {
+     "name": "Rida Fatima",
+     "group": "5th"
+    },
+    {
+     "name": "Shahzaib Talib",
+     "group": "6th"
+    }
+   ],
+   "patrons": [
+    "Ali Khawaja",
+    "Muhammad Wasim"
+   ]
+  },
+  "name04": {
+   "club": "Games & Sports Club",
+   "posters": [
+    "/media/clubs/members/games-sports-1.jpg",
+    "/media/clubs/members/games-sports-2.jpg"
+   ],
+   "people": [
+    {
+     "name": "M. Shah Fahad",
+     "group": "1st"
+    },
+    {
+     "name": "Saim Imran",
+     "group": "1st"
+    },
+    {
+     "name": "Sair Rahman",
+     "group": "2nd"
+    },
+    {
+     "name": "Wasiullah",
+     "group": "2nd"
+    },
+    {
+     "name": "M. Abdullah Latif",
+     "group": "3rd"
+    },
+    {
+     "name": "Irtiza Adil",
+     "group": "3rd"
+    },
+    {
+     "name": "Abdulreham Baig",
+     "group": "4th"
+    },
+    {
+     "name": "Mansoor Ahmad",
+     "group": "4th"
+    },
+    {
+     "name": "Zahoor Fatima",
+     "group": "5th"
+    },
+    {
+     "name": "Abeeha Zahid",
+     "group": "5th"
+    },
+    {
+     "name": "Rabi Khan",
+     "group": "6th"
+    },
+    {
+     "name": "Fadeen Khan",
+     "group": "6th"
+    }
+   ],
+   "patrons": [
+    "Ahad Butt"
+   ]
+  },
+  "name05": {
+   "club": "Arts & Crafts",
+   "posters": [
+    "/media/clubs/members/arts-crafts-1.jpg"
+   ],
+   "people": [
+    {
+     "name": "Amna Sami",
+     "group": "Games & Sports"
+    },
+    {
+     "name": "Kanzuliman",
+     "group": "Debate & Dialogue"
+    },
+    {
+     "name": "Hamna Tariq",
+     "group": "Humanity & Wellbeing"
+    },
+    {
+     "name": "Zainab Nawaz",
+     "group": "Communications & Branding"
+    },
+    {
+     "name": "Zaara Nadeem",
+     "group": "Light of Lahoris"
+    }
+   ],
+   "patrons": [
+    "Zoha Maqbool",
+    "Fatima Azhar",
+    "Usama Yaqoob"
+   ]
+  },
+  "name06": {
+   "club": "Light of Lahoris",
+   "posters": [
+    "/media/clubs/members/light-of-lahoris-1.jpg",
+    "/media/clubs/members/light-of-lahoris-2.jpg"
+   ],
+   "people": [
+    {
+     "name": "Hamza Ali Nasir",
+     "group": "5th"
+    },
+    {
+     "name": "Hafiz Usama bin Umer",
+     "group": "5th"
+    },
+    {
+     "name": "Farhan Wazir",
+     "group": "5th"
+    },
+    {
+     "name": "Umaid Ali",
+     "group": "4th"
+    },
+    {
+     "name": "Abdulrehman Baig",
+     "group": "4th"
+    },
+    {
+     "name": "M. Usman Zubair",
+     "group": "1st"
+    },
+    {
+     "name": "Hamna Nasrullah",
+     "group": "1st"
+    },
+    {
+     "name": "Fatima Talat",
+     "group": "1st"
+    },
+    {
+     "name": "Hifsa",
+     "group": "2nd"
+    },
+    {
+     "name": "Hazrat Umer",
+     "group": "2nd"
+    },
+    {
+     "name": "Ahmed Amir",
+     "group": "3rd"
+    },
+    {
+     "name": "Ahsan Shahid",
+     "group": "3rd"
+    }
+   ],
+   "patrons": [
+    "Zoha Maqbool",
+    "Fatima Azhar",
+    "Usama Yaqoob"
+   ]
+  }
+ }
+}

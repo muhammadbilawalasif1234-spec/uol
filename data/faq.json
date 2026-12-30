@@ -1,0 +1,147 @@
+{
+ "categories": [
+  {
+   "name": "Admissions",
+   "items": [
+    {
+     "q": "When does admission open for Spring 2027?",
+     "a": "Spring 2027 admissions are open now. Applications close on 2 January 2027, and the entry test and interviews are on 3 January 2027. We recommend applying early so there is enough time for interviews, document verification and scholarship processing."
+    },
+    {
+     "q": "What is the minimum eligibility for the undergraduate programs?",
+     "a": "12 years of education (FA, FSc, ICom, A-Levels or equivalent) with a minimum of 40% marks. The UOL entry test is mandatory for all undergraduate applicants. Specific programs (BS A&F for CAF-Qualified Students) have additional eligibility based on ICAP qualifications."
+    },
+    {
+     "q": "Is there an entry test?",
+     "a": "Yes, the UOL Entry Test is mandatory for all applicants except for CAF-Qualified person. Sample papers are available in Download areas.",
+     "link_text": "Download areas",
+     "link_url": "/admissions.html#entry-test-samples"
+    },
+    {
+     "q": "Can I apply with A-Levels or O-Levels?",
+     "a": "Yes. A-Level students need an IBCC equivalency certificate showing at least 40% equivalent marks. Apply with provisional results if your final certificate is delayed; full submission is required before classes begin."
+    },
+    {
+     "q": "I am already an ICAP CAF-qualified student. Can I get credit?",
+     "a": "Yes. We have a dedicated BS Accounting & Finance pathway for CAF-Qualified Students. You enter directly into the 5th semester (60 credit-hour exemptions per HEC notification), keeping your CA progress intact while gaining a four-year BS degree."
+    },
+    {
+     "q": "Are scholarships available?",
+     "a": "Yes. Up to 100% scholarship is available for children of registered workers under the Workers Welfare Fund (PWWF). Merit-based scholarships are also offered each intake; contact the admissions office for current criteria."
+    },
+    {
+     "q": "How do I apply?",
+     "a": "Apply online at admissions.uol.edu.pk. You can also use our short Enquiry Form on the Admissions page to request a callback before applying. Walk-in applications are accepted at the LSAF Admissions Office, 48A/C3 Liberty Market, Gulberg III, Lahore."
+    }
+   ]
+  },
+  {
+   "name": "Programs",
+   "items": [
+    {
+     "q": "How many degree programs does LSAF offer?",
+     "a": "Nine programs across three tiers: six undergraduate (B.Com Hons, BS Accounting & Finance, BS Islamic Banking & Finance, BS Taxation, BS A&F for CAF-Qualified Students, B.Com ADP), two postgraduate (MS A&F, M.Phil A&F), and PhD in Accounting & Finance."
+    },
+    {
+     "q": "What is the difference between B.Com (Hons) and BS Accounting & Finance?",
+     "a": "B.Com Hons is broader (commerce, business law, taxation, economics) and is the traditional gateway into chartered pathways. BS A&F is more focused on accounting and finance aligned with professional accountancy qualifications such CA, ACCA, CIPFA, CPA-US and CFA."
+    },
+    {
+     "q": "Can I switch programs after enrolling?",
+     "a": "Inter-program transfers are possible at the end of the first semester, subject to the meeting program's eligibility requirements and available seats. Talk to your Program Coordinator early."
+    },
+    {
+     "q": "Do you offer evening or weekend classes?",
+     "a": "Most undergraduate programs are morning sessions, Monday to Friday. MS, M.Phil and the BS A&F (CAF) program have evening / weekend options (Friday, Saturday & Sunday). Check each program page for specific timing."
+    },
+    {
+     "q": "Where can I see the full course curriculum for a program?",
+     "a": "Each program has its own Curriculum & Roadmap page accessible by each registered student in personal student portal. The roadmap reflect semester-by-semester courses and credit hours."
+    }
+   ]
+  },
+  {
+   "name": "Fees & Financial",
+   "items": [
+    {
+     "q": "What is the total cost of the BS Accounting & Finance program?",
+     "a": "Use our Fee Estimator on the Admissions page to get a current estimate based on the latest fee structure. The full Fee Structure PDF is available on the Downloads page.",
+     "link_text": "Downloads page",
+     "link_url": "/downloads.html"
+    },
+    {
+     "q": "Is there an installment payment option?",
+     "a": "Yes. Tuition is paid per semester, not as a lump sum. Within each semester, instalment plans can be arranged through the Accounts Office on a case-by-case basis."
+    },
+    {
+     "q": "Do you offer financial aid for low-income families?",
+     "a": "Yes. Workers Welfare Fund (PWWF) scholarships cover up to 100% of tuition for eligible students. Need-based aid is also available; contact the Dean's Office with a written request and supporting documents."
+    },
+    {
+     "q": "Are exam fees included in tuition?",
+     "a": "University examination fees are separate from tuition and are charged each semester. Professional body exam fees (ACCA, ICAP, CIMA, etc.) are paid directly to those bodies and are not part of LSAF tuition."
+    }
+   ]
+  },
+  {
+   "name": "Professional Pathways",
+   "items": [
+    {
+     "q": "How many ACCA paper exemptions can I get?",
+     "a": "Up to nine ACCA papers exemptions for BS Accounting & Finance graduates, subject to ACCA's current policy. BS Taxation, B.Com Hons and BS A&F (CAF) graduates are also eligible for substantial exemptions in CA Pakistan, CA UK, CIMA and CIPFA."
+    },
+    {
+     "q": "Can I become a CA while studying at LSAF?",
+     "a": "Yes. Many students pursue CA Pakistan or CA UK alongside their BS degree, leveraging LSAF's MoUs with chartered firms for the required training period. Talk to your Program Coordinator early to plan the timeline."
+    },
+    {
+     "q": "What MoUs LSAF has with Industry Partners?",
+     "a": "LSAF has formal Memorandums of Understanding with more than 20 Industry partners including chartered accountancy firms and corporate entities. Final year students undertake structured year-long professional training these firms."
+    },
+    {
+     "q": "Do you prepare students for CPA-USA, CMA-USA, EA-USA, CIA-USA, Enrolled Agent-USA?",
+     "a": "Yes. Our preparation programs in partnership with Becker Professional Education help students and graduates to sit and pass these exams."
+    }
+   ]
+  },
+  {
+   "name": "Campus & Student Life",
+   "items": [
+    {
+     "q": "Where is LSAF located?",
+     "a": "LSAF is located at 48A-C/3 Gulberg III, Lahore. The campus is centrally located and easily accessible by public transport."
+    },
+    {
+     "q": "Is hostel accommodation available?",
+     "a": "Yes. The University of Lahore operates separate girls hostels with verified security, meal plans and study facilities. We also refer students (Male & Female) to various private hostels available in LSAF vicinity."
+    },
+    {
+     "q": "Are there clubs and student societies?",
+     "a": "Yes. LSAF students participate in the broader UOL societies and various cultural and sports events. Inter-departmental events are held throughout the year."
+    },
+    {
+     "q": "Is the campus accessible for students with disabilities?",
+     "a": "Yes. Our academic building has ramp and accessible washroom."
+    }
+   ]
+  },
+  {
+   "name": "Career & Outcomes",
+   "items": [
+    {
+     "q": "Where do LSAF graduates work?",
+     "a": "Our graduates work across leading chartered accountant firms, Federal Board of Revenue, leading commercial banks, Islamic banks, asset management firms, and major industrial groups across Pakistan and the Gulf."
+    },
+    {
+     "q": "Does LSAF help with placements?",
+     "a": "Yes. LSAF organise annual recruitment drives with employer from profession, businesses and industry. Our MoUs with more than 20 industry partners give students structured year-long training opportunities, many of which convert into permanent offers."
+    },
+    {
+     "q": "Can I do an MS or PhD at LSAF?",
+     "a": "Yes. Our MS Accounting & Finance, M.Phil A&F and PhD A&F programs are all HEC-recognised. Many BS graduates progress directly into MS & MPhil, and many MS/MPhil graduates progress into PhD with research clusters spanning accounting, finance, sustainability, impact of technology on accounting and finance disciplines etc."
+    }
+   ]
+  }
+ ],
+ "extra_blocks": []
+}

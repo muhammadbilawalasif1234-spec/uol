@@ -1,0 +1,127 @@
+{
+ "topbar": {
+  "phone": "+92 42 35870645-47",
+  "phone_link": "+924235870645",
+  "email": "info@uolcc.edu.pk",
+  "address": "48A/C3 Liberty Market, Gulberg III, Lahore",
+  "deadline_note": "Spring 2027 admissions open"
+ },
+ "hero": {
+  "eyebrow": "A specialised school of accountancy and finance, University of Lahore",
+  "title_main": "Shaping your future in",
+  "title_accent": "accountancy & finance.",
+  "subtitle": "A dedicated school focused on offering accounting and finance degree programs, which provide bridging to professional qualifications such as CA (PAK), CA (ICAEW), ACCA, CIMA-UK, CIPFA-UK, CIA-USA, CMA-USA, CPA-USA. The graduates of these degree programs can avail eligibility and advance level exemptions in such professional qualifications.",
+  "cta_primary_label": "Explore Programs",
+  "cta_secondary_label": "Apply for Spring 2027"
+ },
+ "theme": {
+  "primary_color": "#1d8551",
+  "primary_dark": "#176f44",
+  "gold_accent": "#c8a035",
+  "ink": "#0a2914",
+  "hero_accent_start": "#0a2914",
+  "hero_accent_mid": "#1a5d3f",
+  "hero_accent_mid2": "#2da76e",
+  "hero_accent_end": "#c8a035"
+ },
+ "apply_cta": {
+  "title": "Your career in finance starts here.",
+  "subtitle": "Join the next batch of accountants, financial analysts and Islamic finance professionals shaping Pakistan's economy.",
+  "deadline": "Applications close on January 2, 2027",
+  "cta_label": "Apply for Spring 2027",
+  "cta_url": "https://admissions.uol.edu.pk/"
+ },
+ "footer": {
+  "description": "Lahore School of Accountancy & Finance, a division of the University of Lahore. Building Pakistan's next generation of finance leaders since our founding.",
+  "address": "48A/C3 Liberty Market, Gulberg III\nLahore, Pakistan",
+  "phone": "+92 42 35870645-47",
+  "email": "info@uolcc.edu.pk",
+  "copyright": "© 2026 LSAF, University of Lahore. All rights reserved."
+ },
+ "why_cards": {
+  "card1_title": "Industry Aligned Curriculum",
+  "card1_text": "The curriculum of core subjects based on IFRS, ISA’S, Corporate Law, Taxation Law involving multiple specializations and electives linked with global certifications.",
+  "card2_title": "Professional Faculty",
+  "card2_text": "Learned from professional accountants, CFA charter holders, and industry veterans who bring real business life expertise into classroom",
+  "card3_title": "Embedded on Job Experience",
+  "card3_text": "Our applied bachelor degrees offer one-year embedded work experience with leading industry partners from profession, financial institutions and other renowned businesses.",
+  "card4_title": "Professional Pathways",
+  "card4_text": "Graduates have a direct route to CA-ICAP, CA-ICAEW, ACCA, CIMA-UK, and CIPFA-UK due to the program contents fully aligned with such professional qualifications."
+ },
+ "home_sections": {
+  "why_kicker": "02 / Why LSAF",
+  "why_title": "Built for ambitious minds.",
+  "why_sub": "Four reasons students choose LSAF, and why our graduates lead at the country's top firms.",
+  "pathway_kicker": "",
+  "pathway_title_main": "",
+  "pathway_title_accent": "",
+  "pathway_sub": "",
+  "pathway_cta_text": "",
+  "programs_kicker": "03 / Programs",
+  "programs_title": "Nine degrees. One ambition.",
+  "programs_sub": "From Undergraduate to Doctoral programs we cover a full arc of accounting, business and finance.",
+  "stats_kicker": "04 / By the numbers",
+  "stats_title": "A school measured by outcomes.",
+  "faculty_kicker": "05 / Faculty",
+  "faculty_title": "Taught by subject experts.",
+  "faculty_sub": "Our faculty blend academic rigour with active practice. Faculty include Chartered accountants, CFA charterholders, and published researchers.",
+  "campus_kicker": "06 / Campus life",
+  "campus_title": "A space designed for curious minds.",
+  "campus_sub": "Campus life at school is a dynamic blend of academic rigor, leadership opportunities, and vibrant networking that shapes future professionals into well-rounded leaders.",
+  "news_kicker": "07 / What's on",
+  "news_title": "Recent events & news.",
+  "news_sub": "Guest lectures, industry talks, scholarship announcements and the moments that make LSAF.",
+  "mou_kicker": "07 / Industry partnerships",
+  "mou_title": "Our Industry Partners.",
+  "mou_sub": "Our students train at Pakistan's leading chartered firms through formal Memorandums of Understanding, gaining real audit, tax and advisory experience long before they graduate."
+ },
+ "social": {
+  "facebook": "https://www.facebook.com/share/14ekTxv56JF/",
+  "youtube": "https://www.youtube.com/channel/UCezp0mB4Jf3I217SsG9T2yQ",
+  "instagram": "https://www.instagram.com/uol_city_campus",
+  "linkedin": ""
+ },
+ "brand": {
+  "loader_text": "Lahore School of Accountancy & Finance"
+ },
+ "extra_blocks": [],
+ "removed_keys": [],
+ "image_overrides": [
+  {
+   "from": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1400&q=80&auto=format&fit=crop",
+   "to": "/media/uploads/1788174837284_WhatsApp_Image_2026-08-28_at_1.49.01_PM_2_.jpeg"
+  },
+  {
+   "from": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200&q=80&auto=format&fit=crop",
+   "to": "/media/uploads/1788174875466_WhatsApp_Image_2026-08-28_at_1.49.01_PM_1_.jpeg"
+  },
+  {
+   "from": "https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=1000&q=80&auto=format&fit=crop",
+   "to": "/media/uploads/1788174890010_WhatsApp_Image_2026-08-28_at_1.49.06_PM.jpeg"
+  },
+  {
+   "from": "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=1400&q=80&auto=format&fit=crop",
+   "to": "/media/uploads/1788174921949_WhatsApp_Image_2026-08-28_at_1.49.00_PM.jpeg"
+  },
+  {
+   "from": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1000&q=80&auto=format&fit=crop",
+   "to": "/media/uploads/1788174936087_WhatsApp_Image_2026-08-28_at_1.49.02_PM_1_.jpeg"
+  },
+  {
+   "from": "https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=1200&q=80&auto=format&fit=crop",
+   "to": "/media/uploads/1788174967983_WhatsApp_Image_2026-08-28_at_1.49.04_PM_2_.jpeg"
+  },
+  {
+   "from": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1000&q=80&auto=format&fit=crop",
+   "to": "/media/uploads/1788175005895_WhatsApp_Image_2026-08-28_at_1.49.02_PM.jpeg"
+  },
+  {
+   "from": "https://images.unsplash.com/photo-1554475901-4538ddfbccc2?w=1000&q=80&auto=format&fit=crop",
+   "to": "/media/uploads/1788175017860_WhatsApp_Image_2026-08-28_at_1.49.09_PM_1_.jpeg"
+  }
+ ],
+ "certificates": {
+  "endpoint": "/api/certificates",
+  "admin_enabled": true
+ }
+}

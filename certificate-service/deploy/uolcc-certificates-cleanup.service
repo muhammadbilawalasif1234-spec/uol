@@ -1,0 +1,13 @@
+# One-shot cleanup run, started by the timer below.
+[Unit]
+Description=UOLCC certificate expiry cleanup
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+EnvironmentFile=/etc/uolcc-certificates.env
+WorkingDirectory=/var/www/uolcc.edu.pk/certificate-service/server
+ExecStart=/usr/bin/node cleanup.js
+ReadWritePaths=/var/lib/uolcc-certificates

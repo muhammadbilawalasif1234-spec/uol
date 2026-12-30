@@ -1,0 +1,101 @@
+{
+ "pathways": [
+  {
+   "pill": "Professional Qualified Accountant",
+   "goal_label": "5-year goal",
+   "title": "Qualified Chartered / Professional Accountant.",
+   "description": "Professional accountants perform accounting, finance, audit, tax and advisory work at leading firms, businesses and banks in Pakistan and abroad. LSAF degree program contents are fully aligned with the curriculum of CA-PAK, CA-ICAEW, ACCA and CIMA-UK, which earn you exemptions in 8-9 subjects.",
+   "steps": [
+    {
+     "title": "BS (Hons.) Accounting & Finance",
+     "text": "Complete your 4-year BS Accounting & Finance at LSAF, with contents fully aligned with CA-PAK, CA-ICAEW, ACCA and CIMA-UK."
+    },
+    {
+     "title": "Work Experience",
+     "text": "One-year embedded on-job training with one of our MoU industry partners. Complete practical training as per professional body requirements."
+    },
+    {
+     "title": "Remaining Papers",
+     "text": "The embedded program enables you to complete the remaining CAF-ICAP and ACCA papers during your graduation."
+    },
+    {
+     "title": "Qualified Accountant",
+     "text": "Earn your professional designation and step into your desired audit, tax and advisory roles."
+    }
+   ]
+  },
+  {
+   "pill": "Become Financial Analyst",
+   "goal_label": "5-year goal",
+   "title": "Become Senior finance & investment professional with the CFA Charter or CISI Certifications",
+   "description": "Financial Analyst is the global gold-standard designation for finance and investment professionals. Financial Analysts work in financial institutions, brokerage firms and asset management firms in senior roles.",
+   "steps": [
+    {
+     "title": "BS with Finance Specialization",
+     "text": "Complete a 4-year degree with specialization in finance or securities & investments."
+    },
+    {
+     "title": "CISI Certifications / CFA Levels 1, 2 & 3",
+     "text": "Obtain 2-3 CISI certifications, or qualify the CFA Level 1, 2 and 3 exams."
+    },
+    {
+     "title": "Professional Experience",
+     "text": "Acquire 3-4 years' experience with at least 4,000+ hours in investment decision-making in case of CFA, and 1 year in case of CISI certifications."
+    },
+    {
+     "title": "Obtain CFA Charter or CISI Membership",
+     "text": "Pursue the chartered designation or CISI membership and step into senior roles at financial institutions, brokerage firms and asset management firms in Pakistan and abroad."
+    }
+   ]
+  },
+  {
+   "pill": "Accounting & Finance Professional",
+   "goal_label": "5-year goal",
+   "title": "Senior role in a leading business or financial institution.",
+   "description": "Accounting & finance professionals perform financial reporting, finance, budgeting, treasury and analyst roles in listed companies, banks and FMCGs as finance manager and, in time, CFO.",
+   "steps": [
+    {
+     "title": "BS with Accounting or Finance Specialization",
+     "text": "Complete a 4-year degree with specialization in accounting or finance."
+    },
+    {
+     "title": "Embedded Work Experience",
+     "text": "One-year embedded work experience with one of our MoU industry partners."
+    },
+    {
+     "title": "Professional Certifications",
+     "text": "While on the job, strengthen your profile by acquiring CMA-USA, CIA-USA and CISI-UK certifications using your strong foundation in accounting & finance."
+    },
+    {
+     "title": "Finance Manager, then CFO",
+     "text": "Progress from an executive role to finance manager in financial reporting, budgeting and treasury, on the road to CFO."
+    }
+   ]
+  },
+  {
+   "pill": "Academia & Research",
+   "goal_label": "5-year goal",
+   "title": "Lecturer or Assistant Professor at a leading university.",
+   "description": "Academic careers in accounting and finance offer enhanced teaching skills and career mobility; research publications and the PhD designation are the real foundations.",
+   "steps": [
+    {
+     "title": "BS (Hons.) Degree",
+     "text": "Complete a 4-year degree with a strong CGPA; engagement with research-active faculty opens doors to MS/MPhil admissions."
+    },
+    {
+     "title": "MS / MPhil",
+     "text": "2 years of research-intensive Master's in accounting & finance at LSAF. Define your research interests and publish your research papers in recognized journals."
+    },
+    {
+     "title": "PhD Degree",
+     "text": "Complete 3-5 years of doctoral research in accounting & finance at LSAF, offered since Fall 2013. Specializations include Accounting & Finance."
+    },
+    {
+     "title": "Faculty Member",
+     "text": "Join a recognized university in Pakistan or abroad. Build a strong research portfolio and guide the next generation in contemporary research."
+    }
+   ]
+  }
+ ],
+ "extra_blocks": []
+}

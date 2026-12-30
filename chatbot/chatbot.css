@@ -1,0 +1,45 @@
+/* LSAF free bilingual voice assistant - isolated widget styles */
+#lsaf-chatbot, #lsaf-chatbot * { box-sizing: border-box; }
+#lsaf-chatbot { --lsaf-green:#1d8551; --lsaf-dark:#0a2914; --lsaf-gold:#c8a035; font-family:inherit; color:#15251b; }
+/* WhatsApp-matched floating launcher: same green, circular shape, glow and pulse */
+#lsaf-chatbot .lsaf-launcher { position:fixed; right:24px; bottom:24px; z-index:99990; width:60px; height:60px; border:0; border-radius:50%; background:#25d366; color:#fff; box-shadow:0 8px 24px -6px rgba(37,211,102,.45),0 4px 12px -2px rgba(0,0,0,.15); display:grid; place-items:center; cursor:pointer; transition:transform .35s ease,box-shadow .35s,background .25s; animation:lsaf-wa-pulse 2.6s ease-out infinite; }
+#lsaf-chatbot .lsaf-launcher:hover { transform:translateY(-3px) scale(1.05); background:#1ebe5d; color:#fff; box-shadow:0 12px 30px -6px rgba(37,211,102,.55),0 6px 16px -2px rgba(0,0,0,.2); }
+#lsaf-chatbot .lsaf-launcher svg { width:30px;height:30px;display:block; }
+#lsaf-chatbot .lsaf-launcher::before { content:"";position:absolute;inset:-8px;border-radius:50%;border:2px solid rgba(37,211,102,.4);opacity:0;animation:lsaf-wa-ring 2.6s ease-out infinite;pointer-events:none; }
+@keyframes lsaf-wa-pulse { 0%,100%{box-shadow:0 8px 24px -6px rgba(37,211,102,.45),0 4px 12px -2px rgba(0,0,0,.15),0 0 0 0 rgba(37,211,102,.4)} 50%{box-shadow:0 8px 24px -6px rgba(37,211,102,.55),0 4px 12px -2px rgba(0,0,0,.2),0 0 0 14px rgba(37,211,102,0)} }
+@keyframes lsaf-wa-ring { 0%{transform:scale(.92);opacity:.7} 80%,100%{transform:scale(1.4);opacity:0} }
+#lsaf-chatbot .lsaf-panel { position:fixed; z-index:99991; right:24px; bottom:98px; width:min(390px,calc(100vw - 28px)); height:min(590px,calc(100dvh - 125px)); display:none; flex-direction:column; overflow:hidden; background:#fff; border:1px solid #dce8df; border-radius:19px; box-shadow:0 20px 70px #102d1d35; }
+#lsaf-chatbot .lsaf-panel.is-open { display:flex; animation:lsaf-pop .18s ease-out; }
+@keyframes lsaf-pop { from {opacity:0;transform:translateY(8px) scale(.985)} to {opacity:1;transform:none} }
+#lsaf-chatbot .lsaf-head { display:flex; align-items:center; gap:11px; padding:15px 15px 13px; color:white; background:linear-gradient(115deg,#0a2914,#1d8551); }
+#lsaf-chatbot .lsaf-mark { width:39px;height:39px;border-radius:12px;background:#ffffff20;display:grid;place-items:center;font-weight:800;letter-spacing:-1px;border:1px solid #ffffff35; }
+#lsaf-chatbot .lsaf-headcopy { flex:1;min-width:0; }
+#lsaf-chatbot .lsaf-headcopy strong { display:block;font-size:14px;line-height:1.3; }
+#lsaf-chatbot .lsaf-headcopy small { display:block;font-size:11px;opacity:.8;margin-top:2px; }
+#lsaf-chatbot .lsaf-iconbtn { width:32px;height:32px;border:0;border-radius:9px;background:#ffffff1c;color:#fff;display:grid;place-items:center;cursor:pointer;font-size:18px; }
+#lsaf-chatbot .lsaf-tools { display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 13px;border-bottom:1px solid #edf1ed;background:#fbfdfb; }
+#lsaf-chatbot .lsaf-tools label { font-size:11px;color:#66756b; }
+#lsaf-chatbot .lsaf-tools select { max-width:130px;border:1px solid #d8e4da;border-radius:8px;background:#fff;padding:6px 8px;color:#173c27;font:inherit;font-size:12px; }
+#lsaf-chatbot .lsaf-clear { border:0;background:transparent;color:#64756a;font:inherit;font-size:11px;cursor:pointer;padding:6px; }
+#lsaf-chatbot .lsaf-messages { flex:1;overflow:auto;padding:15px 13px 12px;background:linear-gradient(#fbfdfb,#fff);scroll-behavior:smooth; }
+#lsaf-chatbot .lsaf-msg { max-width:88%;margin:0 0 12px;padding:10px 12px;border-radius:13px;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere; }
+#lsaf-chatbot .lsaf-msg.bot { background:#eff6f0;border:1px solid #e1eee3;border-bottom-left-radius:4px;color:#183a25;margin-right:auto; }
+#lsaf-chatbot .lsaf-msg.user { background:#1d8551;color:#fff;border-bottom-right-radius:4px;margin-left:auto; }
+#lsaf-chatbot .lsaf-msg[dir="rtl"] { text-align:right; }
+#lsaf-chatbot .lsaf-source { display:block;margin-top:7px;padding-top:6px;border-top:1px solid #d8e7da;color:#176f44;font-size:11px;text-decoration:underline; }
+#lsaf-chatbot .lsaf-speak { border:0;background:transparent;color:#176f44;font-size:11px;padding:5px 0 0;cursor:pointer; }
+#lsaf-chatbot .lsaf-suggestions { display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 12px; }
+#lsaf-chatbot .lsaf-suggestions button { border:1px solid #d5e6d8;background:#fff;color:#24623d;border-radius:999px;padding:7px 9px;font:inherit;font-size:11px;cursor:pointer; }
+#lsaf-chatbot .lsaf-status { min-height:17px;padding:0 14px;color:#718075;font-size:10px;background:#fff; }
+#lsaf-chatbot .lsaf-compose { display:flex;align-items:center;gap:7px;padding:10px;border-top:1px solid #e8eee9;background:#fff; }
+#lsaf-chatbot .lsaf-compose input { flex:1;min-width:0;height:40px;border:1px solid #d9e4db;border-radius:11px;padding:0 11px;outline:none;font:inherit;font-size:13px;color:#183a25;background:#fff; }
+#lsaf-chatbot .lsaf-compose input:focus { border-color:#1d8551;box-shadow:0 0 0 3px #1d855118; }
+#lsaf-chatbot .lsaf-action { flex:0 0 40px;width:40px;height:40px;border:0;border-radius:11px;background:#edf5ef;color:#176f44;display:grid;place-items:center;cursor:pointer; }
+#lsaf-chatbot .lsaf-action svg { width:18px;height:18px; }
+#lsaf-chatbot .lsaf-action.send { background:#1d8551;color:#fff; }
+#lsaf-chatbot .lsaf-action.listening { background:#b42318;color:#fff;animation:lsaf-pulse 1.1s infinite; }
+@keyframes lsaf-pulse { 50% { box-shadow:0 0 0 6px #b4231820; } }
+#lsaf-chatbot .lsaf-footnote { padding:0 12px 9px;text-align:center;color:#89958c;background:#fff;font-size:9px; }
+#lsaf-chatbot button:focus-visible, #lsaf-chatbot select:focus-visible, #lsaf-chatbot input:focus-visible { outline:2px solid #c8a035;outline-offset:2px; }
+@media(max-width:520px) { #lsaf-chatbot .lsaf-launcher { right:16px;bottom:16px;width:54px;height:54px; } #lsaf-chatbot .lsaf-panel { right:8px;bottom:82px;width:calc(100vw - 16px);height:min(620px,calc(100dvh - 100px));border-radius:16px; } }
+@media(prefers-reduced-motion:reduce) { #lsaf-chatbot .lsaf-launcher::before {display:none;} #lsaf-chatbot * { animation:none!important;transition:none!important;scroll-behavior:auto!important; } }

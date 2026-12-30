@@ -1,0 +1,13 @@
+# Runs the expiry cleanup every night at 02:30.
+# Persistent=true means a run missed while the server was off happens on boot,
+# so an outage cannot cause expired certificates to linger in Drive.
+[Unit]
+Description=Nightly UOLCC certificate expiry cleanup
+
+[Timer]
+OnCalendar=*-*-* 02:30:00
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

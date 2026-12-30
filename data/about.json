@@ -1,0 +1,74 @@
+{
+ "leadership_messages_head": {
+  "kicker": "03 / Messages from leadership",
+  "title": "From the office of leadership.",
+  "sub": "Messages from the Patron, Chairman, Rector and Dean the people who set the school's direction and stand behind its mission."
+ },
+ "leadership_messages": [
+  {
+   "role": "Founder",
+   "from_name": "M.A. Raoof (Late)",
+   "subtitle": "Founder - University of Lahore",
+   "image": "/media/about/M-A-Raoof.jpg",
+   "paragraphs": [
+    "“As we shape the future, we aim to provide our students with the tools to excel and make a meaningful impact. At The University of Lahore, education is the foundation for sustainable development, and it is our mission to equip every student with the knowledge and skills to lead with integrity and innovation.",
+    "Since its inception as a chartered university, the dedicated efforts of the Board of Governors, Ibadat Educational Trust, teaching faculty and University management have brought it to the level of an internationally recognised university in Pakistan. The University of Lahore has been ranked among the top 550–600 universities of the world and 171–180 in Asian Universities (QS & Times Higher Education Supplement). Regulatory bodies of the Government of Pakistan — including the Pakistan Medical and Dental Council, Pakistan Engineering Council, Pakistan Nursing Council and Pharmacy Council of Pakistan — have accredited its professional programmes.",
+    "I firmly believe that the role of universities in the twenty-first century in Pakistan must respond to the phenomenal changes brought about by rapid advancement in science and technology for the economic development of the country, as well as the challenges posed by globalisation. We are already visualising the future of higher education in the next millennium and making efforts for this purpose. I am confident that our University will achieve this prime objective through the professional competence, commitment and dedication of its management and highly qualified teaching faculty."
+   ],
+   "signature": "M.A. Raoof (Late)",
+   "signature_title": "Founder"
+  },
+  {
+   "role": "Chairman",
+   "from_name": "Awais Raoof",
+   "subtitle": "Chairman, Board of Governors",
+   "image": "/media/about/Awais-Raoof.jpg",
+   "paragraphs": [
+    "At The University of Lahore, we strive to create a nurturing environment that empowers students to become leaders in their fields. Our commitment is to equip them with the skills, knowledge, and ethical foundation to tackle global challenges and drive sustainable progress. We believe in developing an atmosphere of curiosity, collaboration, and excellence that shapes not just successful professionals, but responsible global citizens.",
+    "Lahore School of Accountancy & Finance will go a long way in fulfilling this need. It is encouraging to note that innovative programmes have been initiated at both graduate and postgraduate levels. Our highly qualified professional faculty is developing a workforce for public and private institutions. I wish success to the Dean of LSAF for the efforts he is making. I hope he will keep in mind the recent developments in the field and apply teaching methods aligned with new techniques."
+   ],
+   "signature": "Awais Raoof",
+   "signature_title": "Chairman, Board of Governors"
+  },
+  {
+   "role": "Rector",
+   "from_name": "Prof. Dr. Muhammad Ashraf",
+   "subtitle": "Rector — University of Lahore",
+   "image": "/media/about/Prof-Dr-Muhammad-Ashraf.jpg",
+   "paragraphs": [
+    "At The University of Lahore, our mission is to create an inclusive, dynamic learning environment where students are empowered to thrive academically and professionally. We are committed to delivering innovative education that prepares them for the challenges of the future, ensuring they acquire both technical expertise and the critical thinking skills needed to make a meaningful impact in their respective fields.",
+    "The UOL employs highly qualified faculty that produces world-class research, published in reputable research journals. Our students are valued for their knowledge, talents, skillfulness and ability to conduct research with a problem-solving approach, keeping in view broader societal interests. We create new knowledge through research and excellent teaching, and we improve the welfare of society through community service and outreach. We impart knowledge, attitudes, practical skills and the competencies of critical thinking and creativity to our students.",
+    "At UOL, we offer a platform that polishes students' capabilities to become well-rounded graduates with entrepreneurial skills that make them job creators. I assure parents and prospective students that their decision to join UOL will reap the desired fruits in the times ahead. We visualise a harmonious relationship with our students over the years they will spend with us. We look forward to sending out into the world graduates who are ready to take on the challenges and make this world a better and safer place for the next generations."
+   ],
+   "signature": "Prof. Dr. Muhammad Ashraf",
+   "signature_title": "Rector, University of Lahore"
+  },
+  {
+   "role": "Dean",
+   "from_name": "Mohammad Maqbool (FCA)",
+   "subtitle": "Dean — Lahore School of Accountancy & Finance",
+   "image": "/media/faculty/Mohammad-Maqbool-2026.jpg",
+   "paragraphs": [
+    "Lahore School of Accountancy & Finance has been established to offer graduate and post-graduate programmes in commerce and finance. These courses have been designed to provide students with skills and knowledge in the applied as well as practical aspects of accounting, commerce and finance - preparing competent staff for industry, commerce and preparing for professional accountancy qualifications.",
+    "The standard of accountancy and commerce education in the country has not kept pace with emerging new techniques of business management. Hence, our traditional commerce degree holders have often failed to cope with the requirements of an increasingly competitive, technological, interdependent and rapidly changing business environment. The goal of the University of Lahore is to develop human resources with the desired competency in applied accounting and finance — essential for effective business and organisational development in the country.",
+    "To enable students to pursue a professional accountancy career, our programmes bridge into recognised qualifications such as Chartered Accountancy in Pakistan, Chartered Accountancy in England & Wales, CFA (USA), CPA (USA), ACCA (UK) and CIMA (UK). LSAF is committed to imparting quality education. The atmosphere is conducive and engaging, with a participative learning approach across all study programmes. We have carried out new experiments in curriculum design to provide students with skills and knowledge in the applied as well as practical aspects of accounting, commerce and finance. The recommended study material is syllabus-specific, allowing tutors to effectively cover the entire course within the allocated time without putting unnecessary pressure on students.",
+    "Our programmes also help students specialise in Management, Marketing, Internal Audit, Investment Management, Islamic Banking, Risk Management and many other fields — preparing them to apply these disciplines across business management. Our mission is to develop competent accountants and business managers who measure up to global professional standards. The challenges of the current era are great; we, however, are committed to doing everything possible to develop our human resources to meet these challenges in a befitting manner.",
+    "Recently, LSAF has entered into a joint-venture arrangement with EMILE WOOLF INTERNATIONAL, one of the most respected ACA tuition providers in the UK, to offer the ACA (England & Wales) programme in Pakistan under the umbrella of EMILE WOOLF PAKISTAN. LSAF is also offering the most popular CPA review programme in partnership with DEVRY/BECKER EDUCATIONAL DEVELOPMENT CORP. (USA)."
+   ],
+   "signature": "Muhammad Maqbool",
+   "signature_title": "Dean, LSAF"
+  }
+ ],
+ "removed_keys": [
+  "leadership_messages.0.paragraphs.1",
+  "leadership_messages.0.paragraphs.2",
+  "leadership_messages.1.paragraphs.1",
+  "leadership_messages.2.paragraphs.1",
+  "leadership_messages.2.paragraphs.2",
+  "leadership_messages.3.paragraphs.2",
+  "leadership_messages.3.paragraphs.1",
+  "leadership_messages.3.paragraphs.3",
+  "leadership_messages.3.paragraphs.4"
+ ],
+ "extra_blocks": []
+}

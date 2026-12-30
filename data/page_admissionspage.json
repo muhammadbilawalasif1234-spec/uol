@@ -1,0 +1,102 @@
+{
+ "s01": {
+  "t01": "Home",
+  "t02": "Admissions",
+  "t03": "01"
+ },
+ "s02": {
+  "t01": "Apply on UOL portal",
+  "t02": "Download relevant sample test paper",
+  "t03": "Commerce sample test",
+  "t04": "Pre-Engineering sample test",
+  "t05": "02",
+  "t06": "03",
+  "t07": "04",
+  "t08": " Pre-Medical sample test",
+  "t09": " Computer Science (ICS) sample test",
+  "t10": " Arts & Humanities sample test"
+ },
+ "s04": {
+  "t01": "Stage",
+  "t02": "Date",
+  "t03": "Notes"
+ },
+ "s05": {
+  "t01": "Your full name",
+  "t02": "you@example.com",
+  "t03": "03XX XXXXXXX",
+  "t04": "Questions about scholarships, exemptions, deadlines...",
+  "t05": "Call us:",
+  "t06": "Email:",
+  "t07": "info@uolcc.edu.pk",
+  "t08": "WhatsApp:",
+  "t09": "Apply via UOL Portal",
+  "t10": "Step 1 of 3",
+  "t11": "Inquiry Form",
+  "t12": "Full name",
+  "t13": "Email",
+  "t14": "Phone",
+  "t15": "Next, choose a program",
+  "t16": "Step 2 of 3",
+  "t17": "Which program interests you?",
+  "t18": "Program of interest",
+  "t19": "Intake",
+  "t20": "Back",
+  "t21": "Next",
+  "t22": "Step 3 of 3",
+  "t23": "Anything else we should know?",
+  "t24": "Your message (optional)",
+  "t25": "Back",
+  "t26": "Send Enquiry",
+  "t27": "We respect your privacy. By submitting this form you agree to our",
+  "t28": "Privacy Policy",
+  "t29": "Thank you, your enquiry is on its way.",
+  "t30": "Our admissions counsellor will reach out within one working day. In the meantime, feel free to",
+  "t31": "begin your formal application",
+  "t32": "or browse our",
+  "t33": "9 degree programs",
+  "t34": "+92 42 35870645-47",
+  "t35": "+92 336 1110440"
+ },
+ "s06": {
+  "t01": "e.g. 8",
+  "t02": "Pick a program",
+  "t03": "Discount / scholarship (%)",
+  "t04": "Enter the percentage agreed by management",
+  "t05": "Registration fee (one-time)",
+  "t06": "Total tuition fee (across all semesters)",
+  "t07": "Number of semesters",
+  "t08": "Average per-semester fee",
+  "t09": "Scholarship discount on tuition",
+  "t10": "Estimated total investment",
+  "t11": "Contact",
+  "t12": "info@uolcc.edu.pk",
+  "t13": "for a personalised quote. Tuition fee may increase on average by 5% per annum.",
+  "t14": "Download official fee structure",
+  "t15": "Get a personalised quote",
+  "t16": "Rs 20,000",
+  "t17": "Rs 1,022,050",
+  "t18": "8",
+  "t19": "Rs 127,756",
+  "t20": "-Rs 0",
+  "t21": "Rs 1,042,050"
+ },
+ "s07": {
+  "t01": "Begin Application"
+ },
+ "extra_blocks": [
+  {
+   "section": "s04",
+   "type": "p",
+   "text": "Last Entry Test Date",
+   "size": "s"
+  }
+ ],
+ "layout_moves": [
+  {
+   "item": "extra:0",
+   "target": "key:dates.r5_stage",
+   "pos": "before"
+  }
+ ]
+}

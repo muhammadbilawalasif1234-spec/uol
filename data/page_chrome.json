@@ -1,0 +1,65 @@
+{
+ "s01": {
+  "t01": "info@uolcc.edu.pk",
+  "t02": "48A/C3 Liberty Market, Gulberg III, Lahore",
+  "t03": "Student Login",
+  "t04": "Teacher Login"
+ },
+ "s02": {
+  "t01": "Home",
+  "t02": "About LSAF",
+  "t03": "Degree Programs",
+  "t04": "Professional Programs",
+  "t05": "EDC",
+  "t06": "Faculty & Staff",
+  "t07": "Admissions",
+  "t08": "Exemptions",
+  "t09": "Downloads",
+  "t10": "FAQ",
+  "t11": "News & Events",
+  "t12": "Contact",
+  "t13": "Apply Now"
+ },
+ "s03": {
+  "t01": "Home",
+  "t02": "About LSAF",
+  "t03": "Degree Programs",
+  "t04": "Professional Programs",
+  "t05": "EDC",
+  "t06": "Faculty & Staff",
+  "t07": "Admissions",
+  "t08": "Exemptions",
+  "t09": "Downloads",
+  "t10": "FAQ",
+  "t11": "News & Events",
+  "t12": "Contact",
+  "t13": "Apply Now",
+  "t14": "Student Login",
+  "t15": "Teacher Login"
+ },
+ "s04": {
+  "t01": "Lahore School of Accountancy & Finance, a school of the University of Lahore. Building Pakistan’s next generation of finance leaders.",
+  "t02": "Explore",
+  "t03": "About LSAF",
+  "t04": "Degree Programs",
+  "t05": "Professional Programs",
+  "t06": "EDC",
+  "t07": "Faculty & Staff",
+  "t08": "News & Events",
+  "t09": "For students",
+  "t10": "Admissions",
+  "t11": "Exemptions",
+  "t12": "Apply Online",
+  "t13": "Student Login",
+  "t14": "Teacher Login",
+  "t15": "Reach us",
+  "t16": "48A/C3 Liberty Market, Gulberg III",
+  "t17": "Lahore, Pakistan",
+  "t18": "© 2026 LSAF, University of Lahore. All rights reserved.",
+  "t19": "info@uolcc.edu.pk"
+ },
+ "s05": {
+  "t01": "Skip to content"
+ },
+ "extra_blocks": []
+}

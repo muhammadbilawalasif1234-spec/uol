@@ -1,0 +1,42 @@
+{
+ "hero": {
+  "kicker": "01 / About LSAF",
+  "title": "A school built on focus, rigour and relevance.",
+  "sub": "For decades, the Lahore School of Accountancy & Finance has taught Chartered Accountants, Graduates, and Postgraduates playing roles as accounting & finance professionals, financial analysts, and academicians"
+ },
+ "mission": {
+  "kicker": "02 / Our vision",
+  "title": "Educating leaders who shape the future of finance.",
+  "vision_text": "To be Pakistan's leading school in accounting, finance and Islamic banking recognised internationally for the quality of our graduates, the relevance of our curriculum, and the integrity of our research.",
+  "mission_intro": "Our mission",
+  "mission_points": [
+   "Deliver world-class teaching across professional pathways ACCA, CA, CFA, CMA, CIMA within the structure of a full university degree.",
+   "Conduct research that addresses real challenges in financial reporting, capital markets, Islamic finance and corporate governance.",
+   "Build a faculty of practitioners and scholars who teach with depth and mentor with care.",
+   "Maintain a culture of academic integrity, intellectual ambition and ethical practice.",
+   "Promote global flow of ideas, students and scholars through comprehensive internationalisation"
+  ]
+ },
+ "values": {
+  "kicker": "03 / The values",
+  "title": "Four ideas. Held without compromise.",
+  "items": [
+   {
+    "title": "Specialisation",
+    "text": "We teach accountancy and finance nothing else. The whole school exists to do this one thing properly."
+   },
+   {
+    "title": "Rigour",
+    "text": "Our curriculum is mapped to ACCA, ICAP, CFA, CIMA and CIPFA. We don't dilute. We don't shortcut."
+   },
+   {
+    "title": "Practice",
+    "text": "Faculty are practitioners. Final-year students train year-long with chartered firms. Theory meets reality on day one."
+   },
+   {
+    "title": "Ethics",
+    "text": "Accounting fails when ethics fail. We teach the technical and the moral, equally and explicitly."
+   }
+  ]
+ }
+}

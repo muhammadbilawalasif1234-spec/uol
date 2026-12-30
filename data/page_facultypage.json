@@ -1,0 +1,31 @@
+{
+ "s01": {
+  "t01": "Home",
+  "t02": "Faculty",
+  "t03": "Faculty",
+  "t04": "People who teach",
+  "t05": "and",
+  "t06": "mentor.",
+  "t07": "Our faculty bring together PhD, MS/MPhil, professional accountants, CFA Charter Holders and Islamic finance scholars. In addition, industry and discipline leaders are invited as guest speakers for our students. Every class blends technical content with real-life industry practice.",
+  "t08": "Academicians",
+  "t09": "MS/MPhil, PhD Faculty",
+  "t10": "Professionals",
+  "t11": "CA, ACCA, ACMA, CFA",
+  "t12": "Guest Speakers",
+  "t13": "Expert from Industry and Profession",
+  "t14": "Visitors",
+  "t15": "Industry guests & chairs"
+ },
+ "s02": {
+  "t01": "Faculty office hours posted weekly",
+  "t02": "Learn from them.",
+  "t03": "Every program at LSAF is taught by faculty who care about teaching. Apply to study with them.",
+  "t04": "Apply Now"
+ },
+ "removed_keys": [
+  "s01.t15",
+  "s01.t14",
+  "s02.t01"
+ ],
+ "extra_blocks": []
+}

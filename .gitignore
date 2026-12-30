@@ -1,0 +1,31 @@
+.DS_Store
+node_modules/
+*.log
+.netlify/
+
+# ---------------------------------------------------------------------------
+# Google / certificate-service credentials.
+# These must NEVER reach GitHub. On the server they live in
+# /etc/uolcc-certificates.env (chmod 600), outside this repository.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+*service-account*.json
+*service_account*.json
+*credentials*.json
+*client_secret*.json
+uolcc-certificate-system-*.json
+*.pem
+*.p12
+*.pfx
+*.key
+!assets/**/*.key
+
+# Certificate database and audit log (live data, not source)
+certificate-service/server/data/
+certificate-service/server/*.json.tmp

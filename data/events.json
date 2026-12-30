@@ -1,0 +1,77 @@
+{
+ "items": [
+  {
+   "day": "Soon",
+   "month": "COming",
+   "title": "Student Recruitment Drive & Career Fair Schedule",
+   "meta": "",
+   "category": "",
+   "link_url": "/contact.html",
+   "featured_on_home": false
+  },
+  {
+   "day": "Soon",
+   "month": "Coming",
+   "title": "Industry Guest Visit Schedule",
+   "meta": "",
+   "category": "",
+   "link_url": "/contact.html",
+   "featured_on_home": false
+  },
+  {
+   "day": "Soon",
+   "month": "COming",
+   "title": "Industry Visit Schedule",
+   "meta": "",
+   "category": "",
+   "link_url": "/contact.html",
+   "featured_on_home": false
+  },
+  {
+   "day": "Soon",
+   "month": "COming",
+   "title": "Extra-Curricular Activities Schedule",
+   "meta": "",
+   "category": "",
+   "link_url": "/contact.html",
+   "featured_on_home": false
+  }
+ ],
+ "removed_keys": [
+  "items.2.day",
+  "items.2.month",
+  "items.0.month",
+  "items.0.day",
+  "items.1.month",
+  "items.1.day",
+  "items.3.month",
+  "items.3.day"
+ ],
+ "text_overrides": [
+  {
+   "key": "items.1.month",
+   "size": "m"
+  },
+  {
+   "key": "items.1.day",
+   "size": "s"
+  },
+  {
+   "key": "items.0.month",
+   "size": "m"
+  },
+  {
+   "key": "items.0.day",
+   "size": "s"
+  },
+  {
+   "key": "items.2.month",
+   "size": "m"
+  },
+  {
+   "key": "items.2.day",
+   "size": "s"
+  }
+ ],
+ "extra_blocks": []
+}

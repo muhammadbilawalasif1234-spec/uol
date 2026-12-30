@@ -1,0 +1,94 @@
+{
+ "hero": {
+  "num": "Admissions",
+  "title_main": "Apply to",
+  "title_accent": "LSAF.",
+  "sub": "Admissions to all programs are managed through the University of Lahore central admissions portal. Begin online, counsellors are available throughout the process.",
+  "m1_label": "Intake",
+  "m1_value": "Spring 2027",
+  "m2_label": "Applications close",
+  "m2_value": "2 January 2027",
+  "m3_label": "Entry test",
+  "m3_value": "3 January 2027",
+  "m4_label": "Interview",
+  "m4_value": "Only for MS/MPhil & PhD programs"
+ },
+ "process": {
+  "kicker": "02 / The process",
+  "title_main": "Four steps.",
+  "title_accent": "No surprises.",
+  "sub": "Every application follows the same structured path. Here's what to expect.",
+  "s1_title": "Online Application",
+  "s1_text": "Create your account on the UOL admissions portal and complete your application form. Upload required documents and pay the application fee.",
+  "s2_title": "Entry Test",
+  "s2_text": "Sit for the program-specific entry test at a UOL test centre. Tests assess quantitative reasoning, English and subject knowledge.",
+  "s3_title": "Interview",
+  "s3_text": "Interview is mandatory for MS/MPhil and PhD students. The interview will assess a candidate through evaluation and assessment of his subject knowledge, analytical ability, and academic and research aptitude. In case of PhD interview panel will assess his research knowledge based on published papers and thesis/dissertation.",
+  "s4_title": "Offer & Enrolment",
+  "s4_text": "Successful candidates receive an offer letter. Complete semester enrolment and join orientation."
+ },
+ "req": {
+  "kicker": "01 / Requirements",
+  "title": "Eligibility & documents.",
+  "sub": "Requirements vary by program. Here's the baseline for each tier.",
+  "c1_tag": "Undergraduate",
+  "c1_title": "BS & B.Com programs",
+  "c1_text": "Intermediate (FA, FSc, ICom, A-Levels or equivalent) with at least 45% marks. UOL Entry Test is mandatory for an applicant except for CAF-Qualified person.",
+  "c2_tag": "Postgraduate",
+  "c2_title": "MS & M.Phil A&F",
+  "c2_text": "16-year bachelor's degree (BS, B.Com Hons or equivalent) in accounting, finance or related field with at least 2.5 CGPA on a 4.0 scale. Minimum 50% on UOL admission test OR 50% on GRE / HAT General",
+  "c3_tag": "Doctoral",
+  "c3_title": "PhD A&F",
+  "c3_text": "MS or M.Phil in Accounting & Finance with at least 3.0 CGPA. Research proposal, GRE/HAT (subject) score and interview with the research committee.",
+  "c4_tag": "Documents",
+  "c4_title": "What to upload",
+  "c4_text": "Academic transcripts & certificates, CNIC, two passport-size photos, character certificate, and statement of purpose (for postgraduate & doctoral)."
+ },
+ "dates": {
+  "kicker": "03 / Key dates",
+  "title": "Spring 2027 calendar.",
+  "sub": "Mark these dates. Admissions close on schedule, late applications are not entertained.",
+  "r1_stage": "Applications open",
+  "r1_date": "23 December 2026",
+  "r1_note": "Apply online via UOL admissions portal",
+  "r2_stage": "Applications close",
+  "r2_date": "2 January 2027",
+  "r2_note": "No late submissions",
+  "r3_stage": "Entry Test",
+  "r3_date": "3 January 2027",
+  "r3_note": "Schedule communicated by email",
+  "r4_stage": "Interviews where Applicable",
+  "r4_date": "3 January 2027",
+  "r4_note": "MS/MPhil & PhD programs, same day as the entry test",
+  "r5_stage": "Offer Letters Issued Up till",
+  "r5_date": "As communicated by the University",
+  "r5_note": "Via email and portal",
+  "r6_stage": "Semester begins",
+  "r6_date": "As communicated by the University",
+  "r6_note": "An Orientation week before classes",
+  "r7_stage": "Last Entry Test Date",
+  "r7_date": "3 January 2027",
+  "r7_note": "Final sitting for the entry test"
+ },
+ "enquiry": {
+  "kicker": "Quick enquiry",
+  "title": "Have a question? We will call you back.",
+  "sub": "Not ready to apply yet? Send us a short enquiry. Our admissions counsellor will call you within one working day.",
+  "ready_label": "Ready to formally apply?"
+ },
+ "fee": {
+  "kicker": "Fee estimator",
+  "title": "Estimate your investment.",
+  "sub": "A quick, transparent breakdown of expected tuition. Final fees are confirmed at the time of admission; refer to the official Fee Structure PDF on the Downloads page for current figures.",
+  "note": "Source: Official Fee Structure 2026, 2027 (School of Accountancy and Finance). Numbers are total tuition across all semesters plus one-time registration. Excludes, professional body fees (ACCA, ICAP, CIMA etc), and hostel charges."
+ },
+ "fee_programs": [],
+ "cta": {
+  "title_main": "Ready to",
+  "title_accent": "begin?",
+  "text": "The online portal is open. Counsellors are available by phone and email for any question."
+ },
+ "removed_keys": [
+  "process.sub"
+ ]
+}
